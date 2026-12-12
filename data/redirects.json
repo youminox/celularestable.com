@@ -1,0 +1,2247 @@
+[
+  {
+    "source": "/privacy-policy/",
+    "destination": "/politica-de-privacidad/",
+    "reason": "English slug normalized to Spanish via 301"
+  },
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/sobre-nosotros/",
+    "reason": "Legacy author bio page redirected to E-E-A-T About Us"
+  },
+  {
+    "source": "/guias/que-estabilizador-de-celular-es-bueno/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/guias/los-mejores-estabilizadores-para-celular-en-2024/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/guias/gimbals-recomendados-por-expertos/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/guias/que-estabilizador-de-celular-es-bueno-2/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/guias/como-elegir-el-mejor-estabilizador-para-tu-smartphone/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/guias/gimbals-con-conectividad-bluetooth/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/que-gimbal-comprar-para-grabar-videos/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/usos/guia-para-configurar-un-gimbal-de-celular/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/usos/ajustes-recomendados-para-gimbals/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/usos/trucos-para-grabar-deportes-con-estabilizadores/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Consolidate sports video clone with impressions"
+  },
+  {
+    "source": "/usos/como-evitar-vibraciones-con-un-gimbal/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/usos/como-grabar-videos-de-accion-con-estabilizadores/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/usos/como-utilizar-accesorios-adicionales-con-gimbals/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/usos/como-mejorar-la-calidad-de-video-con-estabilizadores/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/innovaciones/que-es-un-gimbal-y-para-que-sirve/",
+    "destination": "/guias/que-es-un-gimbal-y-para-que-sirve/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/innovaciones/tecnologia-detras-de-los-estabilizadores-de-imagen/",
+    "destination": "/guias/estabilizador-optico-ois-eis-celular/",
+    "reason": "Consolidate OIS/EIS technical explainer posts"
+  },
+  {
+    "source": "/innovaciones/funciones-de-estabilizacion-en-smartphones-modernos/",
+    "destination": "/guias/estabilizador-optico-ois-eis-celular/",
+    "reason": "Consolidate OIS/EIS technical explainer posts"
+  },
+  {
+    "source": "/innovaciones/que-es-el-estabilizador-en-un-celular/",
+    "destination": "/guias/estabilizador-optico-ois-eis-celular/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/innovaciones/estabilizadores-con-inteligencia-artificial/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/innovaciones/avances-recientes-en-estabilizacion-de-video/",
+    "destination": "/guias/que-es-un-gimbal-y-para-que-sirve/",
+    "reason": "Consolidate general gimbal overview posts"
+  },
+  {
+    "source": "/innovaciones/tecnologia-de-seguimiento-facial-en-estabilizadores/",
+    "destination": "/tripodes-ia/seguimiento-facial-ia-en-estabilizadores/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/innovaciones/gimbals-con-integracion-a-redes-sociales/",
+    "destination": "/guias/que-es-un-gimbal-y-para-que-sirve/",
+    "reason": "Consolidate general gimbal overview posts"
+  },
+  {
+    "source": "/innovaciones/la-evolucion-de-los-gimbals-en-la-ultima-decada/",
+    "destination": "/guias/que-es-un-gimbal-y-para-que-sirve/",
+    "reason": "Consolidate general gimbal overview posts"
+  },
+  {
+    "source": "/innovaciones/estabilizadores-con-sensores-avanzados/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/innovaciones/innovaciones-en-gimbals-para-videografia/",
+    "destination": "/guias/que-es-un-gimbal-y-para-que-sirve/",
+    "reason": "Consolidate general gimbal overview posts"
+  },
+  {
+    "source": "/innovaciones/mejoras-en-estabilizacion-optica-y-electronica/",
+    "destination": "/guias/estabilizador-optico-ois-eis-celular/",
+    "reason": "Consolidate OIS/EIS technical explainer posts"
+  },
+  {
+    "source": "/innovaciones/como-funciona-un-estabilizador-de-tres-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/innovaciones/estabilizadores-con-soporte-para-aplicaciones-moviles/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/innovaciones/impacto-de-la-estabilizacion-en-la-calidad-de-video/",
+    "destination": "/guias/estabilizador-optico-ois-eis-celular/",
+    "reason": "Consolidate OIS/EIS technical explainer posts"
+  },
+  {
+    "source": "/innovaciones/estabilizadores-con-control-por-gestos/",
+    "destination": "/guias/estabilizadores-con-control-por-gestos/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/innovaciones/estabilizadores-con-gps-incorporado/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/problemas/que-hacer-si-el-gimbal-se-desbalancea/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/problemas/como-solucionar-problemas-de-conexion-en-gimbals/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/problemas/problemas-con-la-aplicacion-de-estabilizadores-soluciones/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/problemas/soluciones-para-estabilizadores-con-problemas-de-balanceo/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/problemas/soluciones-a-problemas-de-calibracion-en-gimbals/",
+    "destination": "/problemas/por-que-mi-estabilizador-no-se-calibra-correctamente/",
+    "reason": "Consolidate duplicate calibration troubleshooting post"
+  },
+  {
+    "source": "/creatividad/mejores-aplicaciones-para-usar-con-estabilizadores/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/como-usar-un-gimbal-para-grabar-bodas/",
+    "destination": "/usos/como-grabar-bodas-con-gimbal/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/estabilizadores-para-videografia-deportiva/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/estabilizadores-para-videos-de-naturaleza-y-paisajes/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/usos-creativos-de-estabilizadores-en-redes-sociales/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/creatividad/como-usar-un-gimbal-para-grabar-cortometrajes/",
+    "destination": "/usos/como-grabar-cortometrajes-con-gimbal/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/estabilizadores-para-videos-de-tecnologia-y-gadgets/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/creatividad/como-grabar-videos-de-viajes-con-estabilizadores/",
+    "destination": "/guias/mejores-estabilizadores-para-viajes/",
+    "reason": "Consolidate travel video clone with impressions"
+  },
+  {
+    "source": "/creatividad/como-usar-un-gimbal-para-grabar-videos-educativos/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/creatividad/como-grabar-videos-de-tutoriales-con-un-gimbal/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/resenas/dji-osmo-mobile-6-estabilizador-de-cardan-para-telefonos-inteligentes/",
+    "destination": "/resenas/dji-osmo-mobile-6/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/resenas/estabilizador-de-cardan-jcrobot-para-smartphone-la-mejor-luz-para-bicicleta/",
+    "destination": "/resenas/jcrobot-gimbal-plegable/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/resenas/isteady-m6-kit-estabilizador-de-cardan-para-telefono-inteligente-la-mejor-luz-para-bicicleta/",
+    "destination": "/resenas/hohem-isteady-m6-kit/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/resenas/estabilizador-cardan-funsnap-para-iphone-y-android-la-mejor-luz-para-bicicleta/",
+    "destination": "/resenas/funsnap-capture-2s/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/creatividad/ideas-creativas-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+    "destination": "/usos/como-grabar-videos-nocturnos-con-un-gimbal/",
+    "reason": "Consolidate night video clone with impressions"
+  },
+  {
+    "source": "/guias/como-configurar-estabilizador-para-celular-paso-a-paso-sin-errores/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-estabilizador-de-celular-vibra-y-como-solucionarlo/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/apps/las-mejores-opciones-de-apps-para-grabar-con-estabilizador-de-celular-recomendadas-por-expertos/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-completa-entre-los-mejores-modelos-de-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/guias/guia-completa-para-configurar-estabilizador-para-celular-en-casa/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/guia-de-estabilizadores-baratos-para-celular-recomendados-para-grabar/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/creatividad/como-estabilizar-mejor-tus-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-estabilizador-de-celular-vibra-al-grabar-con-celular/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/que-necesitas-para-configurar-estabilizador-para-celular-correctamente/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-baratos-para-celular-para-creadores-de-contenido/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-configurar-estabilizador-para-celular-si-eres-principiante/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/guia-para-elegir-entre-las-mejores-apps-para-grabar-con-estabilizador-de-celular-sin-complicaciones/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-de-celular-vibra-en-medio-de-una-grabacion/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/trucos-para-configurar-estabilizador-para-celular-como-un-profesional/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/guias/errores-comunes-al-configurar-estabilizador-para-celular-y-como-solucionarlos/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/cual-es-la-mejor-opcion-de-comparativa-entre-estabilizadores-para-celular-segun-expertos/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-de-celular-vibra-sin-previo-aviso/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-configurar-estabilizador-para-celular-por-primera-vez/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-configurar-estabilizador-para-celular-en-minutos/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/comparativa-entre-las-principales-apps-para-grabar-con-estabilizador-de-celular-disponibles/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-estabilizador-de-celular-vibra-desde-casa/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-configurar-estabilizador-para-celular-sin-complicaciones/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-configurar-estabilizador-para-celular-desde-cero/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-estabilizador-de-celular-vibra-en-tus-videos/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-configurar-estabilizador-para-celular-sin-necesidad-de-experiencia/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/creatividad/como-grabar-videos-para-youtube-con-estabilizador-de-celular/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/es-dificil-configurar-estabilizador-para-celular-te-explicamos-como-hacerlo-facil/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/cual-es-la-mejor-entre-todas-las-apps-para-grabar-con-estabilizador-de-celular-que-existen/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/tabla-comparativa-detallada-de-comparativa-entre-estabilizadores-para-celular-para-grabar-con-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-de-celular-vibra-sin-herramientas/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-configurar-estabilizador-para-celular-correctamente/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-configurar-estabilizador-para-celular-segun-tu-dispositivo/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-estabilizador-de-celular-vibra-y-como-prevenirlos/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-configurar-estabilizador-para-celular/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/como-como-usar-estabilizador-de-tres-ejes-paso-a-paso-sin-errores/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/funciones-imprescindibles-en-las-apps-para-grabar-con-estabilizador-de-celular-mas-populares/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-estabilizador-de-celular-vibra-al-usarlo/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/guia-completa-para-como-usar-estabilizador-de-tres-ejes-en-casa/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/guias/que-necesitas-para-como-usar-estabilizador-de-tres-ejes-correctamente/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-gimbals-economicos-para-grabar-videos-para-creadores-de-contenido/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/ventajas-y-desventajas-de-los-distintos-tipos-de-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-estabilizador-de-celular-vibra-en-minutos/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/consejos-para-grabar-con-estabilizador/por-que-es-importante-grabar-tomas-fluidas-con-estabilizador-al-grabar-en-movimiento/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-como-usar-estabilizador-de-tres-ejes-si-eres-principiante/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/guias/trucos-para-como-usar-estabilizador-de-tres-ejes-como-un-profesional/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/como-configurar-correctamente-las-apps-para-grabar-con-estabilizador-de-celular-en-tu-celular/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-estabilizador-de-celular-vibra-constantemente/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/errores-comunes-al-como-usar-estabilizador-de-tres-ejes-y-como-solucionarlos/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-como-usar-estabilizador-de-tres-ejes-por-primera-vez/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-estabilizador-de-celular-vibra-descubrelo-aqui/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-como-usar-estabilizador-de-tres-ejes-en-minutos/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/creatividad/como-estabilizar-mejor-tus-videos-para-tiktok-con-estabilizador-de-celular/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-como-usar-estabilizador-de-tres-ejes-sin-complicaciones/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/los-gimbals-economicos-para-grabar-videos-mas-recomendados-por-expertos/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/creatividad/como-mejorar-la-calidad-de-grabaciones-nocturnas-con-estabilizador-de-celular/",
+    "destination": "/usos/como-grabar-videos-nocturnos-con-un-gimbal/",
+    "reason": "Consolidate night video clone with impressions"
+  },
+  {
+    "source": "/apps/trucos-para-aprovechar-al-maximo-las-apps-para-grabar-con-estabilizador-de-celular-en-grabaciones/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/vale-la-pena-invertir-en-comparativa-entre-estabilizadores-para-celular-de-gama-alta/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-estabilizador-de-celular-vibra-con-frecuencia/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-como-usar-estabilizador-de-tres-ejes-desde-cero/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-como-usar-estabilizador-de-tres-ejes-sin-necesidad-de-experiencia/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-estabilizador-de-celular-vibra-con-cualquier-celular/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/es-dificil-como-usar-estabilizador-de-tres-ejes-te-explicamos-como-hacerlo-facil/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-como-usar-estabilizador-de-tres-ejes-correctamente/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/errores-frecuentes-al-usar-apps-para-grabar-con-estabilizador-de-celular-y-como-corregirlos/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/por-que-sucede-que-estabilizador-de-celular-vibra-te-damos-la-respuesta/",
+    "destination": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+    "reason": "Consolidate vibration troubleshooting clones"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-como-usar-estabilizador-de-tres-ejes-segun-tu-dispositivo/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/creatividad/como-estabilizar-mejor-tus-videos-deportivos-con-estabilizador-de-celular/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Consolidate sports video clone with impressions"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-como-usar-estabilizador-de-tres-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-comparativa-entre-estabilizadores-para-celular-segun-su-desempeno-real/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-gimbal-se-apaga-solo-y-como-solucionarlo/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/como-manual-de-uso-de-estabilizador-movil-paso-a-paso-sin-errores/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/guia-completa-para-manual-de-uso-de-estabilizador-movil-en-casa/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/recomendaciones-de-apps-gratuitas-para-apps-para-grabar-con-estabilizador-de-celular-en-moviles/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-gimbal-se-apaga-solo-al-grabar-con-celular/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/que-necesitas-para-manual-de-uso-de-estabilizador-movil-correctamente/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-mejores-estabilizadores-por-menos-de-200-soles-para-creadores-de-contenido/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-manual-de-uso-de-estabilizador-movil-si-eres-principiante/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-gimbal-se-apaga-solo-en-medio-de-una-grabacion/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/trucos-para-manual-de-uso-de-estabilizador-movil-como-un-profesional/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/errores-comunes-al-manual-de-uso-de-estabilizador-movil-y-como-solucionarlos/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/apps-de-pago-mas-completas-para-apps-para-grabar-con-estabilizador-de-celular-profesional/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/lo-que-debes-considerar-al-elegir-entre-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-gimbal-se-apaga-solo-sin-previo-aviso/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-manual-de-uso-de-estabilizador-movil-por-primera-vez/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-manual-de-uso-de-estabilizador-movil-en-minutos/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-por-menos-de-200-soles-para-grabaciones-en-movimiento/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-gimbal-se-apaga-solo-desde-casa/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-manual-de-uso-de-estabilizador-movil-sin-complicaciones/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/los-mejores-estabilizadores-por-menos-de-200-soles-mas-recomendados-por-expertos/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-manual-de-uso-de-estabilizador-movil-desde-cero/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/apps/como-combinar-estabilizador-y-apps-para-grabar-con-estabilizador-de-celular-para-mejores-resultados/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-gimbal-se-apaga-solo-en-tus-videos/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-manual-de-uso-de-estabilizador-movil-sin-necesidad-de-experiencia/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/es-dificil-manual-de-uso-de-estabilizador-movil-te-explicamos-como-hacerlo-facil/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-gimbal-se-apaga-solo-sin-herramientas/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-manual-de-uso-de-estabilizador-movil-correctamente/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/creatividad/como-mejorar-la-calidad-de-videos-de-viajes-con-estabilizador-de-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-viajes/",
+    "reason": "Consolidate travel video clone with impressions"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-manual-de-uso-de-estabilizador-movil-segun-tu-dispositivo/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-por-menos-de-200-soles-para-distintos-tipos-de-usuario/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/apps/ventajas-de-usar-apps-para-grabar-con-estabilizador-de-celular-al-grabar-videos-en-movimiento/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/creatividad/trucos-de-grabacion-para-cortometrajes-caseros-con-estabilizador-de-celular/",
+    "destination": "/usos/como-grabar-cortometrajes-con-gimbal/",
+    "reason": "Consolidate short-film clone with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-gimbal-se-apaga-solo-y-como-prevenirlos/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-manual-de-uso-de-estabilizador-movil/",
+    "destination": "/guias/como-configurar-estabilizador-para-celular/",
+    "reason": "Consolidate setup/manual clones"
+  },
+  {
+    "source": "/guias/como-conectar-estabilizador-al-celular-via-bluetooth-paso-a-paso-sin-errores/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-gimbal-se-apaga-solo-al-usarlo/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/guia-completa-para-conectar-estabilizador-al-celular-via-bluetooth-en-casa/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/que-necesitas-para-conectar-estabilizador-al-celular-via-bluetooth-correctamente/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-grabar-con-estabilizador-de-celular-en-tu-movil/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/que-tipo-de-comparativa-entre-estabilizadores-para-celular-se-adapta-mejor-a-tus-necesidades/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-gimbal-se-apaga-solo-en-minutos/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/consejos-para-grabar-con-estabilizador/por-que-es-importante-tecnicas-de-grabacion-con-gimbal-para-celular-al-grabar-en-movimiento/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-conectar-estabilizador-al-celular-via-bluetooth-si-eres-principiante/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/trucos-para-conectar-estabilizador-al-celular-via-bluetooth-como-un-profesional/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-estabilizadores-gama-media-recomendados-disponibles/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-gimbal-se-apaga-solo-constantemente/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/errores-comunes-al-conectar-estabilizador-al-celular-via-bluetooth-y-como-solucionarlos/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-conectar-estabilizador-al-celular-via-bluetooth-por-primera-vez/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/tips-para-configurar-manualmente-las-apps-para-grabar-con-estabilizador-de-celular-segun-tu-gimbal/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-gimbal-se-apaga-solo-descubrelo-aqui/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/pasos-clave-para-conectar-estabilizador-al-celular-via-bluetooth-en-minutos/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-conectar-estabilizador-al-celular-via-bluetooth-sin-complicaciones/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/ranking-de-comparativa-entre-estabilizadores-para-celular-mas-recomendados-por-usuarios-profesionales/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-gimbal-se-apaga-solo-con-frecuencia/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-conectar-estabilizador-al-celular-via-bluetooth-desde-cero/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-conectar-estabilizador-al-celular-via-bluetooth-sin-necesidad-de-experiencia/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/por-que-elegir-apps-para-grabar-con-estabilizador-de-celular-si-usas-estabilizador-para-celular/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/creatividad/como-mejorar-la-calidad-de-videos-deportivos-con-estabilizador-de-celular/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Consolidate sports video clone with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-gimbal-se-apaga-solo-con-cualquier-celular/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/es-dificil-conectar-estabilizador-al-celular-via-bluetooth-te-explicamos-como-hacerlo-facil/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-conectar-estabilizador-al-celular-via-bluetooth-correctamente/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/por-que-sucede-que-gimbal-se-apaga-solo-te-damos-la-respuesta/",
+    "destination": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+    "reason": "Consolidate cannibalized shutdown clones into master troubleshooting guide"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-conectar-estabilizador-al-celular-via-bluetooth-segun-tu-dispositivo/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-conectar-estabilizador-al-celular-via-bluetooth/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/las-mejores-opciones-de-filmic-pro-para-estabilizadores-moviles-recomendadas-por-expertos/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/diferencias-importantes-que-debes-saber-entre-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-estabilizador-no-reconoce-el-celular-y-como-solucionarlo/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/guias/guia-completa-para-actualizar-estabilizador-de-celular-con-app-en-casa/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-estabilizador-no-reconoce-el-celular-al-grabar-con-celular/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-calidad-precio-para-creadores-para-creadores-de-contenido/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/guia-para-elegir-entre-las-mejores-filmic-pro-para-estabilizadores-moviles-sin-complicaciones/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-no-reconoce-el-celular-en-medio-de-una-grabacion/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-comparativa-entre-estabilizadores-para-celular/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-no-reconoce-el-celular-sin-previo-aviso/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/consejos-para-grabar-con-estabilizador/errores-comunes-al-intentar-movimientos-suaves-al-grabar-con-estabilizador-y-como-evitarlos/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/pasos-clave-para-actualizar-estabilizador-de-celular-con-app-en-minutos/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/comparativa-entre-las-principales-filmic-pro-para-estabilizadores-moviles-disponibles/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-estabilizador-no-reconoce-el-celular-desde-casa/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-estabilizador-no-reconoce-el-celular-en-tus-videos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/cual-es-la-mejor-entre-todas-las-filmic-pro-para-estabilizadores-moviles-que-existen/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/cual-es-el-comparativa-entre-estabilizadores-para-celular-con-mejor-relacion-calidad-precio/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-no-reconoce-el-celular-sin-herramientas/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-estabilizador-no-reconoce-el-celular-y-como-prevenirlos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/guias/como-usar-gimbal-para-grabacion-en-movimiento-paso-a-paso-sin-errores/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/funciones-imprescindibles-en-las-filmic-pro-para-estabilizadores-moviles-mas-populares/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-estabilizador-no-reconoce-el-celular-al-usarlo/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/guias/guia-completa-para-usar-gimbal-para-grabacion-en-movimiento-en-casa/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/guia-de-gimbals-profesionales-de-gama-alta-recomendados-para-grabar/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/que-necesitas-para-usar-gimbal-para-grabacion-en-movimiento-correctamente/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/errores-comunes-al-usar-joystick-del-estabilizador-para-celular-y-como-solucionarlos/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/creatividad/como-grabar-tutoriales-de-cocina-con-estabilizador-de-celular/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/tips-para-configurar-manualmente-las-filmic-pro-para-estabilizadores-moviles-segun-tu-gimbal/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-problemas-de-conexion-bluetooth-del-estabilizador-descubrelo-aqui/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/vale-la-pena-invertir-en-diferencias-entre-gimbals-de-2-y-3-ejes-de-gama-alta/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-problemas-de-conexion-bluetooth-del-estabilizador-con-frecuencia/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/creatividad/errores-que-debes-evitar-en-videos-deportivos-con-estabilizador-de-celular/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Consolidate sports video clone with impressions"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-gimbals-para-celular-con-mejor-rendimiento-precio/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/creatividad/trucos-de-grabacion-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+    "destination": "/usos/como-grabar-videos-nocturnos-con-un-gimbal/",
+    "reason": "Consolidate night video clone with impressions"
+  },
+  {
+    "source": "/apps/por-que-elegir-filmic-pro-para-estabilizadores-moviles-si-usas-estabilizador-para-celular/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-usar-joystick-del-estabilizador-para-celular-sin-necesidad-de-experiencia/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-problemas-de-conexion-bluetooth-del-estabilizador-con-cualquier-celular/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-diferencias-entre-gimbals-de-2-y-3-ejes-segun-su-desempeno-real/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/las-mejores-opciones-de-aplicaciones-compatibles-con-gimbals-para-android-recomendadas-por-expertos/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-usar-joystick-del-estabilizador-para-celular/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-desbalance-del-gimbal-durante-grabacion-y-como-solucionarlo/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/como-solucionar-problemas-de-conexion-del-estabilizador-paso-a-paso-sin-errores/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/donde-comprar-opciones-economicas-en-estabilizadores-para-moviles-sin-perder-calidad/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/creatividad/consejos-de-edicion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/guias/guia-completa-para-solucionar-problemas-de-conexion-del-estabilizador-en-casa/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-desbalance-del-gimbal-durante-grabacion-al-grabar-con-celular/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/que-necesitas-para-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/guia-para-elegir-entre-las-mejores-aplicaciones-compatibles-con-gimbals-para-android-sin-complicaciones/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-solucionar-problemas-de-conexion-del-estabilizador-si-eres-principiante/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-desbalance-del-gimbal-durante-grabacion-en-medio-de-una-grabacion/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/trucos-para-solucionar-problemas-de-conexion-del-estabilizador-como-un-profesional/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-opciones-economicas-en-estabilizadores-para-moviles-disponibles/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/creatividad/mejores-consejos-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/lo-que-debes-considerar-al-elegir-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-desbalance-del-gimbal-durante-grabacion-sin-previo-aviso/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/errores-comunes-al-solucionar-problemas-de-conexion-del-estabilizador-y-como-solucionarlos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/creatividad/trucos-de-grabacion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-solucionar-problemas-de-conexion-del-estabilizador-por-primera-vez/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/comparativa-entre-las-principales-aplicaciones-compatibles-con-gimbals-para-android-disponibles/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-desbalance-del-gimbal-durante-grabacion-desde-casa/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-solucionar-problemas-de-conexion-del-estabilizador-en-minutos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/top-opciones-de-opciones-economicas-en-estabilizadores-para-moviles-para-grabaciones-en-movimiento/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-solucionar-problemas-de-conexion-del-estabilizador-sin-complicaciones/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/los-opciones-economicas-en-estabilizadores-para-moviles-mas-recomendados-por-expertos/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-desbalance-del-gimbal-durante-grabacion-en-tus-videos/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-solucionar-problemas-de-conexion-del-estabilizador-desde-cero/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-opciones-economicas-en-estabilizadores-para-moviles/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-solucionar-problemas-de-conexion-del-estabilizador-sin-necesidad-de-experiencia/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/cual-es-la-mejor-entre-todas-las-aplicaciones-compatibles-con-gimbals-para-android-que-existen/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-desbalance-del-gimbal-durante-grabacion-sin-herramientas/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/es-dificil-solucionar-problemas-de-conexion-del-estabilizador-te-explicamos-como-hacerlo-facil/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-opciones-economicas-en-estabilizadores-para-moviles-baratos/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-desbalance-del-gimbal-durante-grabacion-y-como-prevenirlos/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-solucionar-problemas-de-conexion-del-estabilizador-segun-tu-dispositivo/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-solucionar-problemas-de-conexion-del-estabilizador/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/funciones-imprescindibles-en-las-aplicaciones-compatibles-con-gimbals-para-android-mas-populares/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-desbalance-del-gimbal-durante-grabacion-al-usarlo/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/como-balancear-estabilizador-de-celular-correctamente-paso-a-paso-sin-errores/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/guia-completa-para-balancear-estabilizador-de-celular-correctamente-en-casa/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/que-tipo-de-diferencias-entre-gimbals-de-2-y-3-ejes-se-adapta-mejor-a-tus-necesidades/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-desbalance-del-gimbal-durante-grabacion-en-minutos/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/que-necesitas-para-balancear-estabilizador-de-celular-correctamente-correctamente/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-balancear-estabilizador-de-celular-correctamente-si-eres-principiante/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/creatividad/como-estabilizar-mejor-tus-videos-de-aventura-con-estabilizador-de-celular/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/como-configurar-correctamente-las-aplicaciones-compatibles-con-gimbals-para-android-en-tu-celular/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-desbalance-del-gimbal-durante-grabacion-constantemente/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/trucos-para-balancear-estabilizador-de-celular-correctamente-como-un-profesional/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/errores-comunes-al-balancear-estabilizador-de-celular-correctamente-y-como-solucionarlos/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-desbalance-del-gimbal-durante-grabacion-descubrelo-aqui/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-balancear-estabilizador-de-celular-correctamente-por-primera-vez/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-balancear-estabilizador-de-celular-correctamente-en-minutos/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/apps/trucos-para-aprovechar-al-maximo-las-aplicaciones-compatibles-con-gimbals-para-android-en-grabaciones/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/ranking-de-diferencias-entre-gimbals-de-2-y-3-ejes-mas-recomendados-por-usuarios-profesionales/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-desbalance-del-gimbal-durante-grabacion-con-frecuencia/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-balancear-estabilizador-de-celular-correctamente-sin-complicaciones/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-balancear-estabilizador-de-celular-correctamente-desde-cero/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-desbalance-del-gimbal-durante-grabacion-con-cualquier-celular/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-balancear-estabilizador-de-celular-correctamente-sin-necesidad-de-experiencia/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/es-dificil-balancear-estabilizador-de-celular-correctamente-te-explicamos-como-hacerlo-facil/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/apps/errores-frecuentes-al-usar-aplicaciones-compatibles-con-gimbals-para-android-y-como-corregirlos/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/por-que-sucede-que-desbalance-del-gimbal-durante-grabacion-te-damos-la-respuesta/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-balancear-estabilizador-de-celular-correctamente-correctamente/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-balancear-estabilizador-de-celular-correctamente-segun-tu-dispositivo/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/creatividad/trucos-de-grabacion-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/diferencias-importantes-que-debes-saber-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-fallos-del-motor-del-estabilizador-movil-y-como-solucionarlo/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-balancear-estabilizador-de-celular-correctamente/",
+    "destination": "/usos/como-balancear-un-estabilizador-de-celular/",
+    "reason": "Consolidate gimbal balancing clones"
+  },
+  {
+    "source": "/apps/recomendaciones-de-apps-gratuitas-para-aplicaciones-compatibles-con-gimbals-para-android-en-moviles/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-fallos-del-motor-del-estabilizador-movil-al-grabar-con-celular/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/guia-de-que-estabilizador-comprar-con-presupuesto-limitado-recomendados-para-grabar/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-fallos-del-motor-del-estabilizador-movil-en-medio-de-una-grabacion/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-usar-estabilizador-en-modo-seguimiento-si-eres-principiante/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-que-estabilizador-comprar-con-presupuesto-limitado-disponibles/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/apps-de-pago-mas-completas-para-aplicaciones-compatibles-con-gimbals-para-android-profesional/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-fallos-del-motor-del-estabilizador-movil-sin-previo-aviso/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/errores-comunes-al-usar-estabilizador-en-modo-seguimiento-y-como-solucionarlos/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-fallos-del-motor-del-estabilizador-movil-desde-casa/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/creatividad/como-grabar-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/apps/como-combinar-estabilizador-y-aplicaciones-compatibles-con-gimbals-para-android-para-mejores-resultados/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-fallos-del-motor-del-estabilizador-movil-en-tus-videos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-usar-estabilizador-en-modo-seguimiento-desde-cero/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-que-estabilizador-comprar-con-presupuesto-limitado/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/consejos-para-encontrar-que-estabilizador-comprar-con-presupuesto-limitado-sin-gastar-de-mas/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/creatividad/ideas-creativas-para-videos-deportivos-con-estabilizador-de-celular/",
+    "destination": "/usos/estabilizadores-para-grabar-deportes/",
+    "reason": "Consolidate sports video clone with impressions"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/cual-es-el-diferencias-entre-gimbals-de-2-y-3-ejes-con-mejor-relacion-calidad-precio/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-fallos-del-motor-del-estabilizador-movil-sin-herramientas/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/apps/ventajas-de-usar-aplicaciones-compatibles-con-gimbals-para-android-al-grabar-videos-en-movimiento/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-fallos-del-motor-del-estabilizador-movil-y-como-prevenirlos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-usar-estabilizador-en-modo-seguimiento-segun-tu-dispositivo/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-usar-estabilizador-en-modo-seguimiento/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-fallos-del-motor-del-estabilizador-movil-al-usarlo/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/como-controlar-estabilizador-desde-aplicacion-movil-paso-a-paso-sin-errores/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/guia-completa-para-controlar-estabilizador-desde-aplicacion-movil-en-casa/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/top-5-de-diferencias-entre-gimbals-de-2-y-3-ejes-para-grabar-contenido-profesional-desde-tu-celular/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/apps/todo-lo-que-debes-saber-antes-de-instalar-aplicaciones-compatibles-con-gimbals-para-android-en-tu-movil/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-fallos-del-motor-del-estabilizador-movil-en-minutos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/que-necesitas-para-controlar-estabilizador-desde-aplicacion-movil-correctamente/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-controlar-estabilizador-desde-aplicacion-movil-si-eres-principiante/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/comparativa-entre-estabilizadores-para-celular-menos-de-500-soles-mas-valorados/",
+    "destination": "/guias/mejores-estabilizadores-para-celular/",
+    "reason": "Consolidate cannibalized best-stabilizers listicles"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-fallos-del-motor-del-estabilizador-movil-constantemente/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/trucos-para-controlar-estabilizador-desde-aplicacion-movil-como-un-profesional/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/errores-comunes-al-controlar-estabilizador-desde-aplicacion-movil-y-como-solucionarlos/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/apps/tips-para-configurar-manualmente-las-aplicaciones-compatibles-con-gimbals-para-android-segun-tu-gimbal/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-fallos-del-motor-del-estabilizador-movil-descubrelo-aqui/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-controlar-estabilizador-desde-aplicacion-movil-por-primera-vez/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/pasos-clave-para-controlar-estabilizador-desde-aplicacion-movil-en-minutos/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-diferencias-entre-gimbals-de-2-y-3-ejes/",
+    "destination": "/guias/diferencias-gimbals-2-y-3-ejes/",
+    "reason": "Consolidate 2-axis vs 3-axis clones into canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-fallos-del-motor-del-estabilizador-movil-con-frecuencia/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-controlar-estabilizador-desde-aplicacion-movil-sin-complicaciones/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-controlar-estabilizador-desde-aplicacion-movil-desde-cero/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-para-celular-menos-de-500-soles/",
+    "destination": "/guias/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/apps/por-que-elegir-aplicaciones-compatibles-con-gimbals-para-android-si-usas-estabilizador-para-celular/",
+    "destination": "/apps/aplicaciones-compatibles-con-gimbals-android/",
+    "reason": "Consolidate Android gimbal app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-fallos-del-motor-del-estabilizador-movil-con-cualquier-celular/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-controlar-estabilizador-desde-aplicacion-movil-sin-necesidad-de-experiencia/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/es-dificil-controlar-estabilizador-desde-aplicacion-movil-te-explicamos-como-hacerlo-facil/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/por-que-sucede-que-fallos-del-motor-del-estabilizador-movil-te-damos-la-respuesta/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-controlar-estabilizador-desde-aplicacion-movil-correctamente/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-controlar-estabilizador-desde-aplicacion-movil-segun-tu-dispositivo/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/creatividad/tecnicas-profesionales-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+    "destination": "/usos/grabar-naturaleza-y-paisajes-con-gimbal/",
+    "reason": "Consolidate nature video clone with impressions"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-completa-entre-los-mejores-modelos-de-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/las-mejores-opciones-de-apps-para-controlar-gimbals-por-bluetooth-recomendadas-por-expertos/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-ruido-extrano-en-estabilizador-de-celular-y-como-solucionarlo/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-controlar-estabilizador-desde-aplicacion-movil/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/guias/como-emparejar-gimbal-con-telefono-android-o-iphone-paso-a-paso-sin-errores/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-ruido-extrano-en-estabilizador-de-celular-al-grabar-con-celular/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/guia-completa-para-emparejar-gimbal-con-telefono-android-o-iphone-en-casa/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/que-necesitas-para-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/apps/guia-para-elegir-entre-las-mejores-apps-para-controlar-gimbals-por-bluetooth-sin-complicaciones/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-ruido-extrano-en-estabilizador-de-celular-en-medio-de-una-grabacion/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/consejos-esenciales-para-emparejar-gimbal-con-telefono-android-o-iphone-si-eres-principiante/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/trucos-para-emparejar-gimbal-con-telefono-android-o-iphone-como-un-profesional/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/cual-es-la-mejor-opcion-de-zhiyun-vs-dji-osmo-mobile-segun-expertos/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-ruido-extrano-en-estabilizador-de-celular-sin-previo-aviso/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/errores-comunes-al-emparejar-gimbal-con-telefono-android-o-iphone-y-como-solucionarlos/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/guias/recomendaciones-antes-de-emparejar-gimbal-con-telefono-android-o-iphone-por-primera-vez/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/comparativa-entre-las-principales-apps-para-controlar-gimbals-por-bluetooth-disponibles/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-ruido-extrano-en-estabilizador-de-celular-desde-casa/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/pasos-clave-para-emparejar-gimbal-con-telefono-android-o-iphone-en-minutos/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-de-bajo-costo-para-grabaciones-en-movimiento/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/cual-es-la-mejor-forma-de-emparejar-gimbal-con-telefono-android-o-iphone-sin-complicaciones/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-ruido-extrano-en-estabilizador-de-celular-en-tus-videos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/todo-lo-que-debes-saber-para-emparejar-gimbal-con-telefono-android-o-iphone-desde-cero/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-mejores-estabilizadores-de-bajo-costo/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/tutorial-basico-para-emparejar-gimbal-con-telefono-android-o-iphone-sin-necesidad-de-experiencia/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/consejos-para-encontrar-mejores-estabilizadores-de-bajo-costo-sin-gastar-de-mas/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/apps/cual-es-la-mejor-entre-todas-las-apps-para-controlar-gimbals-por-bluetooth-que-existen/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/tabla-comparativa-detallada-de-zhiyun-vs-dji-osmo-mobile-para-grabar-con-celular/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-ruido-extrano-en-estabilizador-de-celular-sin-herramientas/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/es-dificil-emparejar-gimbal-con-telefono-android-o-iphone-te-explicamos-como-hacerlo-facil/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/review-de-los-mejores-estabilizadores-de-bajo-costo-mas-equilibrados-en-calidad-y-precio/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/guia-practica-sobre-como-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-ruido-extrano-en-estabilizador-de-celular-y-como-prevenirlos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/guias/configuracion-ideal-para-emparejar-gimbal-con-telefono-android-o-iphone-segun-tu-dispositivo/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-de-bajo-costo-para-distintos-tipos-de-usuario/",
+    "destination": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+    "reason": "Consolidate budget stabilizer clones with impressions"
+  },
+  {
+    "source": "/guias/solucion-rapida-para-fallos-al-emparejar-gimbal-con-telefono-android-o-iphone/",
+    "destination": "/guias/como-conectar-gimbal-celular-bluetooth/",
+    "reason": "Consolidate Bluetooth pairing tutorials into single canonical guide"
+  },
+  {
+    "source": "/apps/funciones-imprescindibles-en-las-apps-para-controlar-gimbals-por-bluetooth-mas-populares/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-ruido-extrano-en-estabilizador-de-celular-al-usarlo/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/ventajas-y-desventajas-de-los-distintos-tipos-de-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-ruido-extrano-en-estabilizador-de-celular-en-minutos/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/apps/como-configurar-correctamente-las-apps-para-controlar-gimbals-por-bluetooth-en-tu-celular/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-ruido-extrano-en-estabilizador-de-celular-constantemente/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-ruido-extrano-en-estabilizador-de-celular-descubrelo-aqui/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/apps/trucos-para-aprovechar-al-maximo-las-apps-para-controlar-gimbals-por-bluetooth-en-grabaciones/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/vale-la-pena-invertir-en-zhiyun-vs-dji-osmo-mobile-de-gama-alta/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-ruido-extrano-en-estabilizador-de-celular-con-frecuencia/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-ruido-extrano-en-estabilizador-de-celular-con-cualquier-celular/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/apps/errores-frecuentes-al-usar-apps-para-controlar-gimbals-por-bluetooth-y-como-corregirlos/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/por-que-sucede-que-ruido-extrano-en-estabilizador-de-celular-te-damos-la-respuesta/",
+    "destination": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+    "reason": "Consolidate motor failure clones into master guide"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-zhiyun-vs-dji-osmo-mobile-segun-su-desempeno-real/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/recomendaciones-de-apps-gratuitas-para-apps-para-controlar-gimbals-por-bluetooth-en-moviles/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Valuable topic migrated via 1-hop 301 to clean canonical slug/hub"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-movimientos-bruscos-al-usar-estabilizador-al-grabar-con-celular/",
+    "destination": "/problemas/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/lo-que-debes-considerar-al-elegir-entre-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/apps-de-pago-mas-completas-para-apps-para-controlar-gimbals-por-bluetooth-profesional/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/apps/como-combinar-estabilizador-y-apps-para-controlar-gimbals-por-bluetooth-para-mejores-resultados/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/ventajas-de-usar-apps-para-controlar-gimbals-por-bluetooth-al-grabar-videos-en-movimiento/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-controlar-gimbals-por-bluetooth-en-tu-movil/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/que-tipo-de-zhiyun-vs-dji-osmo-mobile-se-adapta-mejor-a-tus-necesidades/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/tips-para-configurar-manualmente-las-apps-para-controlar-gimbals-por-bluetooth-segun-tu-gimbal/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-movimientos-bruscos-al-usar-estabilizador-descubrelo-aqui/",
+    "destination": "/problemas/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/consejos-para-grabar-con-estabilizador/como-lograr-que-grabacion-de-camara-lenta-con-gimbal-se-vea-como-en-cine/",
+    "destination": "/usos/",
+    "reason": "Secondary pruned post with minor impressions -> 301 to canonical category hub"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/ranking-de-zhiyun-vs-dji-osmo-mobile-mas-recomendados-por-usuarios-profesionales/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/apps/por-que-elegir-apps-para-controlar-gimbals-por-bluetooth-si-usas-estabilizador-para-celular/",
+    "destination": "/apps/apps-controlar-gimbal-bluetooth/",
+    "reason": "Consolidate Bluetooth gimbal control app clones"
+  },
+  {
+    "source": "/apps/las-mejores-opciones-de-configuraciones-recomendadas-en-apps-de-grabacion-movil-recomendadas-por-expertos/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/diferencias-importantes-que-debes-saber-entre-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-error-al-emparejar-estabilizador-con-app-y-como-solucionarlo/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-evitar-que-error-al-emparejar-estabilizador-con-app-al-grabar-con-celular/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/guia-para-elegir-entre-las-mejores-configuraciones-recomendadas-en-apps-de-grabacion-movil-sin-complicaciones/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-hacer-cuando-error-al-emparejar-estabilizador-con-app-en-medio-de-una-grabacion/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-error-al-emparejar-estabilizador-con-app-sin-previo-aviso/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/comparativa-entre-las-principales-configuraciones-recomendadas-en-apps-de-grabacion-movil-disponibles/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-error-al-emparejar-estabilizador-con-app-desde-casa/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-error-al-emparejar-estabilizador-con-app-en-tus-videos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/cual-es-la-mejor-entre-todas-las-configuraciones-recomendadas-en-apps-de-grabacion-movil-que-existen/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/cual-es-el-zhiyun-vs-dji-osmo-mobile-con-mejor-relacion-calidad-precio/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-error-al-emparejar-estabilizador-con-app-sin-herramientas/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-error-al-emparejar-estabilizador-con-app-y-como-prevenirlos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/funciones-imprescindibles-en-las-configuraciones-recomendadas-en-apps-de-grabacion-movil-mas-populares/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-error-al-emparejar-estabilizador-con-app-al-usarlo/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/top-5-de-zhiyun-vs-dji-osmo-mobile-para-grabar-contenido-profesional-desde-tu-celular/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-error-al-emparejar-estabilizador-con-app-en-minutos/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/como-configurar-correctamente-las-configuraciones-recomendadas-en-apps-de-grabacion-movil-en-tu-celular/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-error-al-emparejar-estabilizador-con-app-constantemente/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/es-normal-que-error-al-emparejar-estabilizador-con-app-descubrelo-aqui/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/apps/trucos-para-aprovechar-al-maximo-las-configuraciones-recomendadas-en-apps-de-grabacion-movil-en-grabaciones/",
+    "destination": "/apps/mejores-apps-para-estabilizadores-de-celular/",
+    "reason": "Consolidate recording app clones"
+  },
+  {
+    "source": "/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-zhiyun-vs-dji-osmo-mobile/",
+    "destination": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+    "reason": "Consolidate DJI vs Zhiyun clones into master comparison"
+  },
+  {
+    "source": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-error-al-emparejar-estabilizador-con-app-con-frecuencia/",
+    "destination": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+    "reason": "Consolidate Bluetooth/app connection error clones into #1 traffic leader"
+  },
+  {
+    "source": "/category/apps/",
+    "destination": "/apps/",
+    "reason": "WP category archive -> /apps/"
+  },
+  {
+    "source": "/category/comparativas-de-estabilizadores-para-celular/",
+    "destination": "/resenas/",
+    "reason": "WP category archive -> /resenas/"
+  },
+  {
+    "source": "/category/consejos-para-grabar-con-estabilizador/",
+    "destination": "/usos/",
+    "reason": "WP category archive -> /usos/"
+  },
+  {
+    "source": "/category/creatividad/",
+    "destination": "/usos/",
+    "reason": "WP category archive -> /usos/"
+  },
+  {
+    "source": "/category/errores-comunes-y-soluciones/",
+    "destination": "/problemas/",
+    "reason": "WP category archive -> /problemas/"
+  },
+  {
+    "source": "/category/estabilizadores-por-rango-de-precio/",
+    "destination": "/guias/",
+    "reason": "WP category archive -> /guias/"
+  },
+  {
+    "source": "/category/guias/",
+    "destination": "/guias/",
+    "reason": "WP category archive -> /guias/"
+  },
+  {
+    "source": "/category/innovaciones/",
+    "destination": "/guias/",
+    "reason": "WP category archive -> /guias/"
+  },
+  {
+    "source": "/category/problemas/",
+    "destination": "/problemas/",
+    "reason": "WP category archive -> /problemas/"
+  },
+  {
+    "source": "/category/resenas/",
+    "destination": "/resenas/",
+    "reason": "WP category archive -> /resenas/"
+  },
+  {
+    "source": "/category/usos/",
+    "destination": "/usos/",
+    "reason": "WP category archive -> /usos/"
+  }
+]

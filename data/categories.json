@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "guias",
+    "name": "Gimbals de 3 Ejes y Guías de Compra",
+    "shortName": "Gimbals 3 Ejes",
+    "icon": "gimbal",
+    "description": "Comparativas técnicas de estabilizadores de 3 ejes por modelo de celular, carga máxima en gramos, batería y presupuesto real.",
+    "metaTitle": "Mejores Gimbals de 3 Ejes y Guías de Compra | CelularEstable",
+    "metaDescription": "Guías técnicas para elegir gimbal de 3 ejes compatible con tu iPhone o Android: payload en gramos, torque de motores, autonomía y comparativas.",
+    "featured": true
+  },
+  {
+    "slug": "resenas",
+    "name": "Reseñas y Comparativas Directas",
+    "shortName": "Reseñas y Vs",
+    "icon": "compare",
+    "description": "Análisis técnicos modelo a modelo y enfrentamientos directos entre DJI Osmo Mobile, Insta360 Flow, Zhiyun Smooth y Hohem iSteady.",
+    "metaTitle": "Reseñas y Comparativas de Estabilizadores Móviles | CelularEstable",
+    "metaDescription": "Pruebas técnicas y duelos cara a cara de gimbals y estabilizadores para smartphone: especificaciones reales, pros, contras y ofertas en Amazon.",
+    "featured": true
+  },
+  {
+    "slug": "tripodes-ia",
+    "name": "Trípodes con Seguimiento Facial IA 360°",
+    "shortName": "Trípodes IA 360°",
+    "icon": "tracking",
+    "description": "Soportes motorizados con seguimiento facial inteligente sin app, control por gestos y DockKit para clases, cocina, fitness y directos.",
+    "metaTitle": "Trípodes con Seguimiento Facial IA 360° | CelularEstable",
+    "metaDescription": "Guías y comparativas de trípodes con seguimiento facial IA sin app, sensores ópticos 360° y bases motorizadas para grabar solo con celular.",
+    "featured": true
+  },
+  {
+    "slug": "selfie-sticks",
+    "name": "Selfie Sticks Estabilizados y Grips MagSafe",
+    "shortName": "Selfie Sticks & Grips",
+    "icon": "grip",
+    "description": "Estabilizadores de 1 y 2 ejes ultraligeros, trípodes de viaje extensibles y empuñaduras magnéticas MagSafe con obturador Bluetooth.",
+    "metaTitle": "Selfie Sticks Estabilizados y Grips MagSafe | CelularEstable",
+    "metaDescription": "Comparativas de selfie sticks con estabilizador, trípodes compactos de viaje y empuñaduras MagSafe ergonómicas para iPhone y Android.",
+    "featured": true
+  },
+  {
+    "slug": "soportes-antivibracion",
+    "name": "Soportes Antivibración para Moto, Bici y Auto",
+    "shortName": "Moto, Bici y Auto",
+    "icon": "mount",
+    "description": "Soportes con amortiguador mecánico para proteger la cámara OIS en motocicleta, manubrio MTB y soportes magnéticos de tablero.",
+    "metaTitle": "Soportes Antivibración para Moto, Bici y Auto | CelularEstable",
+    "metaDescription": "Protege el estabilizador óptico OIS de tu celular con soportes antivibración para moto, bicicleta y auto: Quad Lock, Peak Design y más.",
+    "featured": true
+  },
+  {
+    "slug": "rigs-cine-movil",
+    "name": "Jaulas, Rigs, Lentes y Filtros de Cine Móvil",
+    "shortName": "Rigs y Cine Móvil",
+    "icon": "rig",
+    "description": "Jaulas de aluminio SmallRig y Ulanzi, mangos laterales duales, soportes SSD ProRes, lentes anamórficos y filtros ND/CPL magnéticos.",
+    "metaTitle": "Jaulas, Rigs, Lentes y Filtros de Cine Móvil | CelularEstable",
+    "metaDescription": "Equipa tu smartphone como cámara de cine: jaulas profesionales, empuñaduras dobles, filtros ND variables y lentes externas compatibles.",
+    "featured": true
+  },
+  {
+    "slug": "audio-movil",
+    "name": "Micrófonos Inalámbricos para Grabar con Gimbal",
+    "shortName": "Audio Móvil",
+    "icon": "mic",
+    "description": "Micrófonos solaperos USB-C y Lightning ultraligeros que no desbalancean los motores del gimbal: DJI Mic Mini, Hollyland Lark y Rode.",
+    "metaTitle": "Micrófonos Inalámbricos para Grabar con Gimbal | CelularEstable",
+    "metaDescription": "Comparativas de micrófonos inalámbricos ligeros para smartphone y gimbal: peso del receptor, cancelación de ruido y configuración de ganancia.",
+    "featured": true
+  },
+  {
+    "slug": "iluminacion-movil",
+    "name": "Luces LED Portátiles y Kits de Vlogging",
+    "shortName": "Luces LED & Kits",
+    "icon": "light",
+    "description": "Paneles LED RGB de bolsillo, luces magnéticas para horquilla de gimbal, anillos MagSafe y kits completos de vlogging para creadores.",
+    "metaTitle": "Luces LED Portátiles y Kits de Vlogging Móvil | CelularEstable",
+    "metaDescription": "Guías de iluminación portátil CRI 95+, luces magnéticas para gimbal sin sobrecargar motores y kits de vlogging completos para celular.",
+    "featured": true
+  },
+  {
+    "slug": "problemas",
+    "name": "Calibración, Motores y Solución de Fallos",
+    "shortName": "Solución de Fallos",
+    "icon": "wrench",
+    "description": "Diagnóstico técnico paso a paso: gimbal que vibra, se apaga solo, no conecta por Bluetooth, pierde balanceo o muestra códigos LED.",
+    "metaTitle": "Problemas de Gimbals y Soluciones Técnicas | CelularEstable",
+    "metaDescription": "Soluciona fallos reales en tu estabilizador para celular: calibración IMU, desconexiones Bluetooth, sobrecarga de motores y vibraciones.",
+    "featured": true
+  },
+  {
+    "slug": "usos",
+    "name": "Técnicas de Grabación, Modos y Movimiento",
+    "shortName": "Técnicas y Usos",
+    "icon": "cinema",
+    "description": "Domina el ninja walk, modos PF/PTF/FPV/Lock, regla de obturación de 180°, transiciones, bodas, viajes, deportes y reels verticales.",
+    "metaTitle": "Técnicas de Grabación y Modos de Gimbal | CelularEstable",
+    "metaDescription": "Aprende a grabar tomas cinematográficas fluidas con celular y gimbal: paso ninja, ajustes de FPS, balanceo físico y movimientos de cámara.",
+    "featured": true
+  },
+  {
+    "slug": "apps",
+    "name": "Apps de Grabación y Control Bluetooth",
+    "shortName": "Apps de Grabación",
+    "icon": "apps",
+    "description": "Configuración avanzada de Blackmagic Camera, DJI Mimo, Insta360, ZY Cami, Hohem Joy y compatibilidad de control Bluetooth en Android e iOS.",
+    "metaTitle": "Apps para Grabar y Controlar Gimbals en Celular | CelularEstable",
+    "metaDescription": "Guías de las mejores apps gratuitas y profesionales para grabar con estabilizador en Android y iPhone, ajustes manuales y control Bluetooth.",
+    "featured": false
+  }
+]

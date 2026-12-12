@@ -1,0 +1,3423 @@
+{
+  "property": "https://celularestable.com/",
+  "range": "2025-08-12..2026-12-12",
+  "totalRows": 427,
+  "rows": [
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+      "path": "/problemas/por-que-mi-gimbal-no-conecta-con-el-celular/",
+      "clicks": 33,
+      "impressions": 539,
+      "ctr": "6.12%",
+      "position": 5.8
+    },
+    {
+      "url": "https://celularestable.com/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+      "path": "/guias/comparativa-dji-osmo-vs-zhiyun-smooth/",
+      "clicks": 26,
+      "impressions": 568,
+      "ctr": "4.58%",
+      "position": 13.4
+    },
+    {
+      "url": "https://celularestable.com/problemas/como-reparar-un-estabilizador-danado/",
+      "path": "/problemas/como-reparar-un-estabilizador-danado/",
+      "clicks": 9,
+      "impressions": 456,
+      "ctr": "1.97%",
+      "position": 9.2
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-gimbal-se-apaga-solo-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-gimbal-se-apaga-solo-descubrelo-aqui/",
+      "clicks": 8,
+      "impressions": 183,
+      "ctr": "4.37%",
+      "position": 5.3
+    },
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+      "path": "/problemas/por-que-mi-estabilizador-se-apaga-solo/",
+      "clicks": 7,
+      "impressions": 309,
+      "ctr": "2.27%",
+      "position": 8.2
+    },
+    {
+      "url": "https://celularestable.com/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+      "path": "/problemas/soluciones-para-gimbals-con-problemas-de-motor/",
+      "clicks": 6,
+      "impressions": 146,
+      "ctr": "4.11%",
+      "position": 29
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/por-que-sucede-que-gimbal-se-apaga-solo-te-damos-la-respuesta/",
+      "path": "/errores-comunes-y-soluciones/por-que-sucede-que-gimbal-se-apaga-solo-te-damos-la-respuesta/",
+      "clicks": 5,
+      "impressions": 154,
+      "ctr": "3.25%",
+      "position": 4.9
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+      "path": "/guias/que-necesitas-para-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+      "clicks": 5,
+      "impressions": 164,
+      "ctr": "3.05%",
+      "position": 8.9
+    },
+    {
+      "url": "https://celularestable.com/apps/recomendaciones-de-apps-gratuitas-para-apps-para-grabar-con-estabilizador-de-celular-en-moviles/",
+      "path": "/apps/recomendaciones-de-apps-gratuitas-para-apps-para-grabar-con-estabilizador-de-celular-en-moviles/",
+      "clicks": 4,
+      "impressions": 257,
+      "ctr": "1.56%",
+      "position": 16.6
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-conectar-estabilizador-al-celular-via-bluetooth-en-casa/",
+      "path": "/guias/guia-completa-para-conectar-estabilizador-al-celular-via-bluetooth-en-casa/",
+      "clicks": 4,
+      "impressions": 226,
+      "ctr": "1.77%",
+      "position": 7.5
+    },
+    {
+      "url": "https://celularestable.com/problemas/que-hacer-si-el-estabilizador-no-carga/",
+      "path": "/problemas/que-hacer-si-el-estabilizador-no-carga/",
+      "clicks": 4,
+      "impressions": 106,
+      "ctr": "3.77%",
+      "position": 6.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-gimbal-se-apaga-solo-y-como-prevenirlos/",
+      "path": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-gimbal-se-apaga-solo-y-como-prevenirlos/",
+      "clicks": 3,
+      "impressions": 35,
+      "ctr": "8.57%",
+      "position": 6.2
+    },
+    {
+      "url": "https://celularestable.com/problemas/soluciones-para-estabilizadores-que-no-giran-correctamente/",
+      "path": "/problemas/soluciones-para-estabilizadores-que-no-giran-correctamente/",
+      "clicks": 3,
+      "impressions": 58,
+      "ctr": "5.17%",
+      "position": 6.6
+    },
+    {
+      "url": "https://celularestable.com/apps/guia-para-elegir-entre-las-mejores-aplicaciones-compatibles-con-gimbals-para-android-sin-complicaciones/",
+      "path": "/apps/guia-para-elegir-entre-las-mejores-aplicaciones-compatibles-con-gimbals-para-android-sin-complicaciones/",
+      "clicks": 2,
+      "impressions": 13,
+      "ctr": "15.38%",
+      "position": 7.8
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/lo-que-debes-considerar-al-elegir-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "path": "/comparativas-de-estabilizadores-para-celular/lo-que-debes-considerar-al-elegir-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "clicks": 2,
+      "impressions": 51,
+      "ctr": "3.92%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/creatividad/mejores-aplicaciones-para-usar-con-estabilizadores/",
+      "path": "/creatividad/mejores-aplicaciones-para-usar-con-estabilizadores/",
+      "clicks": 2,
+      "impressions": 179,
+      "ctr": "1.12%",
+      "position": 14.5
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-emparejar-gimbal-con-telefono-android-o-iphone-en-casa/",
+      "path": "/guias/guia-completa-para-emparejar-gimbal-con-telefono-android-o-iphone-en-casa/",
+      "clicks": 2,
+      "impressions": 82,
+      "ctr": "2.44%",
+      "position": 9.5
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/que-es-el-estabilizador-en-un-celular/",
+      "path": "/innovaciones/que-es-el-estabilizador-en-un-celular/",
+      "clicks": 2,
+      "impressions": 138,
+      "ctr": "1.45%",
+      "position": 48.6
+    },
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-estabilizador-no-se-calibra-correctamente/",
+      "path": "/problemas/por-que-mi-estabilizador-no-se-calibra-correctamente/",
+      "clicks": 2,
+      "impressions": 37,
+      "ctr": "5.41%",
+      "position": 8.5
+    },
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-gimbal-pierde-la-conexion-bluetooth/",
+      "path": "/problemas/por-que-mi-gimbal-pierde-la-conexion-bluetooth/",
+      "clicks": 2,
+      "impressions": 69,
+      "ctr": "2.90%",
+      "position": 6.4
+    },
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-gimbal-se-mueve-erraticamente/",
+      "path": "/problemas/por-que-mi-gimbal-se-mueve-erraticamente/",
+      "clicks": 2,
+      "impressions": 30,
+      "ctr": "6.67%",
+      "position": 13.3
+    },
+    {
+      "url": "https://celularestable.com/problemas/que-hacer-si-el-gimbal-se-resetea-solo/",
+      "path": "/problemas/que-hacer-si-el-gimbal-se-resetea-solo/",
+      "clicks": 2,
+      "impressions": 79,
+      "ctr": "2.53%",
+      "position": 9.5
+    },
+    {
+      "url": "https://celularestable.com/problemas/soluciones-a-problemas-de-calibracion-en-gimbals/",
+      "path": "/problemas/soluciones-a-problemas-de-calibracion-en-gimbals/",
+      "clicks": 2,
+      "impressions": 29,
+      "ctr": "6.90%",
+      "position": 13.7
+    },
+    {
+      "url": "https://celularestable.com/usos/consejos-para-usar-gimbals-en-exteriores/",
+      "path": "/usos/consejos-para-usar-gimbals-en-exteriores/",
+      "clicks": 2,
+      "impressions": 113,
+      "ctr": "1.77%",
+      "position": 48.7
+    },
+    {
+      "url": "https://celularestable.com/apps/apps-de-pago-mas-completas-para-aplicaciones-compatibles-con-gimbals-para-android-profesional/",
+      "path": "/apps/apps-de-pago-mas-completas-para-aplicaciones-compatibles-con-gimbals-para-android-profesional/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": "50.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/apps/comparativa-entre-las-principales-aplicaciones-compatibles-con-gimbals-para-android-disponibles/",
+      "path": "/apps/comparativa-entre-las-principales-aplicaciones-compatibles-con-gimbals-para-android-disponibles/",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": "11.11%",
+      "position": 17.4
+    },
+    {
+      "url": "https://celularestable.com/apps/errores-frecuentes-al-usar-aplicaciones-compatibles-con-gimbals-para-android-y-como-corregirlos/",
+      "path": "/apps/errores-frecuentes-al-usar-aplicaciones-compatibles-con-gimbals-para-android-y-como-corregirlos/",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": "5.88%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/apps/las-mejores-opciones-de-aplicaciones-compatibles-con-gimbals-para-android-recomendadas-por-expertos/",
+      "path": "/apps/las-mejores-opciones-de-aplicaciones-compatibles-con-gimbals-para-android-recomendadas-por-expertos/",
+      "clicks": 1,
+      "impressions": 83,
+      "ctr": "1.20%",
+      "position": 9.1
+    },
+    {
+      "url": "https://celularestable.com/apps/recomendaciones-de-apps-gratuitas-para-aplicaciones-compatibles-con-gimbals-para-android-en-moviles/",
+      "path": "/apps/recomendaciones-de-apps-gratuitas-para-aplicaciones-compatibles-con-gimbals-para-android-en-moviles/",
+      "clicks": 1,
+      "impressions": 40,
+      "ctr": "2.50%",
+      "position": 8.3
+    },
+    {
+      "url": "https://celularestable.com/apps/recomendaciones-de-apps-gratuitas-para-apps-para-controlar-gimbals-por-bluetooth-en-moviles/",
+      "path": "/apps/recomendaciones-de-apps-gratuitas-para-apps-para-controlar-gimbals-por-bluetooth-en-moviles/",
+      "clicks": 1,
+      "impressions": 54,
+      "ctr": "1.85%",
+      "position": 8.5
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": "3.70%",
+      "position": 6.9
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/ranking-de-diferencias-entre-gimbals-de-2-y-3-ejes-mas-recomendados-por-usuarios-profesionales/",
+      "path": "/comparativas-de-estabilizadores-para-celular/ranking-de-diferencias-entre-gimbals-de-2-y-3-ejes-mas-recomendados-por-usuarios-profesionales/",
+      "clicks": 1,
+      "impressions": 32,
+      "ctr": "3.13%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/top-5-de-diferencias-entre-gimbals-de-2-y-3-ejes-para-grabar-contenido-profesional-desde-tu-celular/",
+      "path": "/comparativas-de-estabilizadores-para-celular/top-5-de-diferencias-entre-gimbals-de-2-y-3-ejes-para-grabar-contenido-profesional-desde-tu-celular/",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": "8.33%",
+      "position": 7.1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/errores-comunes-al-intentar-movimientos-suaves-al-grabar-con-estabilizador-y-como-evitarlos/",
+      "path": "/consejos-para-grabar-con-estabilizador/errores-comunes-al-intentar-movimientos-suaves-al-grabar-con-estabilizador-y-como-evitarlos/",
+      "clicks": 1,
+      "impressions": 3,
+      "ctr": "33.33%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-tutoriales-de-cocina-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-tutoriales-de-cocina-con-estabilizador-de-celular/",
+      "clicks": 1,
+      "impressions": 4,
+      "ctr": "25.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-para-youtube-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-videos-para-youtube-con-estabilizador-de-celular/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": "50.00%",
+      "position": 40.5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-usar-un-gimbal-para-grabar-bodas/",
+      "path": "/creatividad/como-usar-un-gimbal-para-grabar-bodas/",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": "3.70%",
+      "position": 24.1
+    },
+    {
+      "url": "https://celularestable.com/creatividad/trucos-de-grabacion-para-cortometrajes-caseros-con-estabilizador-de-celular/",
+      "path": "/creatividad/trucos-de-grabacion-para-cortometrajes-caseros-con-estabilizador-de-celular/",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": "50.00%",
+      "position": 9.5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/usos-creativos-de-estabilizadores-en-redes-sociales/",
+      "path": "/creatividad/usos-creativos-de-estabilizadores-en-redes-sociales/",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": "5.88%",
+      "position": 24.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/causas-comunes-de-por-que-fallos-del-motor-del-estabilizador-movil-y-como-solucionarlo/",
+      "path": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-fallos-del-motor-del-estabilizador-movil-y-como-solucionarlo/",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": "10.00%",
+      "position": 4.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-gimbal-se-apaga-solo-desde-casa/",
+      "path": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-gimbal-se-apaga-solo-desde-casa/",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": "10.00%",
+      "position": 6.3
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-fallos-del-motor-del-estabilizador-movil-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-fallos-del-motor-del-estabilizador-movil-en-medio-de-una-grabacion/",
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": "2.22%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-gimbal-se-apaga-solo-con-frecuencia/",
+      "path": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-gimbal-se-apaga-solo-con-frecuencia/",
+      "clicks": 1,
+      "impressions": 24,
+      "ctr": "4.17%",
+      "position": 5.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/soluciones-rapidas-cuando-desbalance-del-gimbal-durante-grabacion-sin-previo-aviso/",
+      "path": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-desbalance-del-gimbal-durante-grabacion-sin-previo-aviso/",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": "11.11%",
+      "position": 11.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-de-celular-vibra-sin-herramientas/",
+      "path": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-de-celular-vibra-sin-herramientas/",
+      "clicks": 1,
+      "impressions": 40,
+      "ctr": "2.50%",
+      "position": 11.1
+    },
+    {
+      "url": "https://celularestable.com/guias/como-emparejar-gimbal-con-telefono-android-o-iphone-paso-a-paso-sin-errores/",
+      "path": "/guias/como-emparejar-gimbal-con-telefono-android-o-iphone-paso-a-paso-sin-errores/",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": "4.76%",
+      "position": 8.3
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-configurar-estabilizador-para-celular-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-configurar-estabilizador-para-celular-si-eres-principiante/",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": "8.33%",
+      "position": 32.5
+    },
+    {
+      "url": "https://celularestable.com/guias/estabilizadores-compatibles-con-gopro-y-celulares/",
+      "path": "/guias/estabilizadores-compatibles-con-gopro-y-celulares/",
+      "clicks": 1,
+      "impressions": 503,
+      "ctr": "0.20%",
+      "position": 55.5
+    },
+    {
+      "url": "https://celularestable.com/guias/estabilizadores-resistentes-al-agua/",
+      "path": "/guias/estabilizadores-resistentes-al-agua/",
+      "clicks": 1,
+      "impressions": 53,
+      "ctr": "1.89%",
+      "position": 11.6
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-como-usar-estabilizador-de-tres-ejes-en-casa/",
+      "path": "/guias/guia-completa-para-como-usar-estabilizador-de-tres-ejes-en-casa/",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": "10.00%",
+      "position": 11.7
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-manual-de-uso-de-estabilizador-movil-en-casa/",
+      "path": "/guias/guia-completa-para-manual-de-uso-de-estabilizador-movil-en-casa/",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": "8.33%",
+      "position": 15.6
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-manual-de-uso-de-estabilizador-movil-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-manual-de-uso-de-estabilizador-movil-correctamente/",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": "10.00%",
+      "position": 24.2
+    },
+    {
+      "url": "https://celularestable.com/guias/los-mejores-estabilizadores-para-celular-en-2024/",
+      "path": "/guias/los-mejores-estabilizadores-para-celular-en-2024/",
+      "clicks": 1,
+      "impressions": 865,
+      "ctr": "0.12%",
+      "position": 66.5
+    },
+    {
+      "url": "https://celularestable.com/guias/mejores-estabilizadores-para-viajes/",
+      "path": "/guias/mejores-estabilizadores-para-viajes/",
+      "clicks": 1,
+      "impressions": 445,
+      "ctr": "0.22%",
+      "position": 62.8
+    },
+    {
+      "url": "https://celularestable.com/guias/trucos-para-configurar-estabilizador-para-celular-como-un-profesional/",
+      "path": "/guias/trucos-para-configurar-estabilizador-para-celular-como-un-profesional/",
+      "clicks": 1,
+      "impressions": 23,
+      "ctr": "4.35%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-sensores-avanzados/",
+      "path": "/innovaciones/estabilizadores-con-sensores-avanzados/",
+      "clicks": 1,
+      "impressions": 380,
+      "ctr": "0.26%",
+      "position": 67.3
+    },
+    {
+      "url": "https://celularestable.com/problemas/como-arreglar-un-estabilizador-con-partes-sueltas/",
+      "path": "/problemas/como-arreglar-un-estabilizador-con-partes-sueltas/",
+      "clicks": 1,
+      "impressions": 90,
+      "ctr": "1.11%",
+      "position": 9.4
+    },
+    {
+      "url": "https://celularestable.com/problemas/como-solucionar-problemas-de-conexion-en-gimbals/",
+      "path": "/problemas/como-solucionar-problemas-de-conexion-en-gimbals/",
+      "clicks": 1,
+      "impressions": 104,
+      "ctr": "0.96%",
+      "position": 7.8
+    },
+    {
+      "url": "https://celularestable.com/resenas/estabilizador-cardan-funsnap-para-iphone-y-android-la-mejor-luz-para-bicicleta/",
+      "path": "/resenas/estabilizador-cardan-funsnap-para-iphone-y-android-la-mejor-luz-para-bicicleta/",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": "4.76%",
+      "position": 28.4
+    },
+    {
+      "url": "https://celularestable.com/usos/como-grabar-videos-cinematograficos-con-un-gimbal/",
+      "path": "/usos/como-grabar-videos-cinematograficos-con-un-gimbal/",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": "12.50%",
+      "position": 49.9
+    },
+    {
+      "url": "https://celularestable.com/usos/como-usar-estabilizadores-en-eventos-en-vivo/",
+      "path": "/usos/como-usar-estabilizadores-en-eventos-en-vivo/",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": "6.25%",
+      "position": 28.1
+    },
+    {
+      "url": "https://celularestable.com/usos/como-usar-un-gimbal-para-grabar-en-360-grados/",
+      "path": "/usos/como-usar-un-gimbal-para-grabar-en-360-grados/",
+      "clicks": 1,
+      "impressions": 45,
+      "ctr": "2.22%",
+      "position": 36.2
+    },
+    {
+      "url": "https://celularestable.com/usos/tips-para-grabar-entrevistas-con-estabilizadores/",
+      "path": "/usos/tips-para-grabar-entrevistas-con-estabilizadores/",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": "14.29%",
+      "position": 12.6
+    },
+    {
+      "url": "https://celularestable.com/",
+      "path": "/",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": "0.00%",
+      "position": 16.9
+    },
+    {
+      "url": "https://celularestable.com/apps/apps-de-pago-mas-completas-para-apps-para-controlar-gimbals-por-bluetooth-profesional/",
+      "path": "/apps/apps-de-pago-mas-completas-para-apps-para-controlar-gimbals-por-bluetooth-profesional/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 8.5
+    },
+    {
+      "url": "https://celularestable.com/apps/apps-de-pago-mas-completas-para-apps-para-grabar-con-estabilizador-de-celular-profesional/",
+      "path": "/apps/apps-de-pago-mas-completas-para-apps-para-grabar-con-estabilizador-de-celular-profesional/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6.5
+    },
+    {
+      "url": "https://celularestable.com/apps/como-combinar-estabilizador-y-aplicaciones-compatibles-con-gimbals-para-android-para-mejores-resultados/",
+      "path": "/apps/como-combinar-estabilizador-y-aplicaciones-compatibles-con-gimbals-para-android-para-mejores-resultados/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/apps/como-combinar-estabilizador-y-apps-para-grabar-con-estabilizador-de-celular-para-mejores-resultados/",
+      "path": "/apps/como-combinar-estabilizador-y-apps-para-grabar-con-estabilizador-de-celular-para-mejores-resultados/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 8.4
+    },
+    {
+      "url": "https://celularestable.com/apps/como-configurar-correctamente-las-aplicaciones-compatibles-con-gimbals-para-android-en-tu-celular/",
+      "path": "/apps/como-configurar-correctamente-las-aplicaciones-compatibles-con-gimbals-para-android-en-tu-celular/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/apps/comparativa-entre-las-principales-apps-para-controlar-gimbals-por-bluetooth-disponibles/",
+      "path": "/apps/comparativa-entre-las-principales-apps-para-controlar-gimbals-por-bluetooth-disponibles/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 11.5
+    },
+    {
+      "url": "https://celularestable.com/apps/cual-es-la-mejor-entre-todas-las-aplicaciones-compatibles-con-gimbals-para-android-que-existen/",
+      "path": "/apps/cual-es-la-mejor-entre-todas-las-aplicaciones-compatibles-con-gimbals-para-android-que-existen/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": "0.00%",
+      "position": 9.4
+    },
+    {
+      "url": "https://celularestable.com/apps/cual-es-la-mejor-entre-todas-las-apps-para-controlar-gimbals-por-bluetooth-que-existen/",
+      "path": "/apps/cual-es-la-mejor-entre-todas-las-apps-para-controlar-gimbals-por-bluetooth-que-existen/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/apps/cual-es-la-mejor-entre-todas-las-apps-para-grabar-con-estabilizador-de-celular-que-existen/",
+      "path": "/apps/cual-es-la-mejor-entre-todas-las-apps-para-grabar-con-estabilizador-de-celular-que-existen/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": "0.00%",
+      "position": 26
+    },
+    {
+      "url": "https://celularestable.com/apps/funciones-imprescindibles-en-las-aplicaciones-compatibles-con-gimbals-para-android-mas-populares/",
+      "path": "/apps/funciones-imprescindibles-en-las-aplicaciones-compatibles-con-gimbals-para-android-mas-populares/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 9.4
+    },
+    {
+      "url": "https://celularestable.com/apps/funciones-imprescindibles-en-las-apps-para-grabar-con-estabilizador-de-celular-mas-populares/",
+      "path": "/apps/funciones-imprescindibles-en-las-apps-para-grabar-con-estabilizador-de-celular-mas-populares/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 9.4
+    },
+    {
+      "url": "https://celularestable.com/apps/funciones-imprescindibles-en-las-filmic-pro-para-estabilizadores-moviles-mas-populares/",
+      "path": "/apps/funciones-imprescindibles-en-las-filmic-pro-para-estabilizadores-moviles-mas-populares/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 83
+    },
+    {
+      "url": "https://celularestable.com/apps/guia-para-elegir-entre-las-mejores-apps-para-controlar-gimbals-por-bluetooth-sin-complicaciones/",
+      "path": "/apps/guia-para-elegir-entre-las-mejores-apps-para-controlar-gimbals-por-bluetooth-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.2
+    },
+    {
+      "url": "https://celularestable.com/apps/las-mejores-opciones-de-apps-para-controlar-gimbals-por-bluetooth-recomendadas-por-expertos/",
+      "path": "/apps/las-mejores-opciones-de-apps-para-controlar-gimbals-por-bluetooth-recomendadas-por-expertos/",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": "0.00%",
+      "position": 8.4
+    },
+    {
+      "url": "https://celularestable.com/apps/las-mejores-opciones-de-apps-para-grabar-con-estabilizador-de-celular-recomendadas-por-expertos/",
+      "path": "/apps/las-mejores-opciones-de-apps-para-grabar-con-estabilizador-de-celular-recomendadas-por-expertos/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 41.2
+    },
+    {
+      "url": "https://celularestable.com/apps/tips-para-configurar-manualmente-las-aplicaciones-compatibles-con-gimbals-para-android-segun-tu-gimbal/",
+      "path": "/apps/tips-para-configurar-manualmente-las-aplicaciones-compatibles-con-gimbals-para-android-segun-tu-gimbal/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 11
+    },
+    {
+      "url": "https://celularestable.com/apps/todo-lo-que-debes-saber-antes-de-instalar-aplicaciones-compatibles-con-gimbals-para-android-en-tu-movil/",
+      "path": "/apps/todo-lo-que-debes-saber-antes-de-instalar-aplicaciones-compatibles-con-gimbals-para-android-en-tu-movil/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 8.7
+    },
+    {
+      "url": "https://celularestable.com/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-controlar-gimbals-por-bluetooth-en-tu-movil/",
+      "path": "/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-controlar-gimbals-por-bluetooth-en-tu-movil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-grabar-con-estabilizador-de-celular-en-tu-movil/",
+      "path": "/apps/todo-lo-que-debes-saber-antes-de-instalar-apps-para-grabar-con-estabilizador-de-celular-en-tu-movil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 31
+    },
+    {
+      "url": "https://celularestable.com/apps/trucos-para-aprovechar-al-maximo-las-aplicaciones-compatibles-con-gimbals-para-android-en-grabaciones/",
+      "path": "/apps/trucos-para-aprovechar-al-maximo-las-aplicaciones-compatibles-con-gimbals-para-android-en-grabaciones/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/apps/ventajas-de-usar-aplicaciones-compatibles-con-gimbals-para-android-al-grabar-videos-en-movimiento/",
+      "path": "/apps/ventajas-de-usar-aplicaciones-compatibles-con-gimbals-para-android-al-grabar-videos-en-movimiento/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 97
+    },
+    {
+      "url": "https://celularestable.com/author/charlie2mlgmail-com/page/31/",
+      "path": "/author/charlie2mlgmail-com/page/31/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/aviso-legal/",
+      "path": "/aviso-legal/",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/category/consejos-para-grabar-con-estabilizador/page/4/",
+      "path": "/category/consejos-para-grabar-con-estabilizador/page/4/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 3.5
+    },
+    {
+      "url": "https://celularestable.com/category/creatividad/",
+      "path": "/category/creatividad/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/category/guias/",
+      "path": "/category/guias/",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": "0.00%",
+      "position": 9.5
+    },
+    {
+      "url": "https://celularestable.com/category/guias/page/11/",
+      "path": "/category/guias/page/11/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/category/innovaciones/",
+      "path": "/category/innovaciones/",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": "0.00%",
+      "position": 36.8
+    },
+    {
+      "url": "https://celularestable.com/category/problemas/",
+      "path": "/category/problemas/",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": "0.00%",
+      "position": 11.3
+    },
+    {
+      "url": "https://celularestable.com/category/resenas/",
+      "path": "/category/resenas/",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": "0.00%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/category/usos/",
+      "path": "/category/usos/",
+      "clicks": 0,
+      "impressions": 118,
+      "ctr": "0.00%",
+      "position": 55.7
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-zhiyun-vs-dji-osmo-mobile/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparacion-de-autonomia-estabilidad-y-diseno-en-zhiyun-vs-dji-osmo-mobile/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-comparativa-entre-estabilizadores-para-celular/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-comparativa-entre-estabilizadores-para-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 3.5
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-basada-en-precio-peso-y-funciones-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 8.1
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-completa-entre-los-mejores-modelos-de-zhiyun-vs-dji-osmo-mobile/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-completa-entre-los-mejores-modelos-de-zhiyun-vs-dji-osmo-mobile/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": "0.00%",
+      "position": 10.6
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-comparativa-entre-estabilizadores-para-celular/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-comparativa-entre-estabilizadores-para-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7.5
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": "0.00%",
+      "position": 6.1
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-zhiyun-vs-dji-osmo-mobile/",
+      "path": "/comparativas-de-estabilizadores-para-celular/comparativa-honesta-entre-los-modelos-mas-vendidos-de-zhiyun-vs-dji-osmo-mobile/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 6.3
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/cual-es-el-zhiyun-vs-dji-osmo-mobile-con-mejor-relacion-calidad-precio/",
+      "path": "/comparativas-de-estabilizadores-para-celular/cual-es-el-zhiyun-vs-dji-osmo-mobile-con-mejor-relacion-calidad-precio/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.8
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/cual-es-la-mejor-opcion-de-zhiyun-vs-dji-osmo-mobile-segun-expertos/",
+      "path": "/comparativas-de-estabilizadores-para-celular/cual-es-la-mejor-opcion-de-zhiyun-vs-dji-osmo-mobile-segun-expertos/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 7.2
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/diferencias-importantes-que-debes-saber-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "path": "/comparativas-de-estabilizadores-para-celular/diferencias-importantes-que-debes-saber-entre-diferencias-entre-gimbals-de-2-y-3-ejes/",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": "0.00%",
+      "position": 7.1
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/que-tipo-de-diferencias-entre-gimbals-de-2-y-3-ejes-se-adapta-mejor-a-tus-necesidades/",
+      "path": "/comparativas-de-estabilizadores-para-celular/que-tipo-de-diferencias-entre-gimbals-de-2-y-3-ejes-se-adapta-mejor-a-tus-necesidades/",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": "0.00%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/que-tipo-de-zhiyun-vs-dji-osmo-mobile-se-adapta-mejor-a-tus-necesidades/",
+      "path": "/comparativas-de-estabilizadores-para-celular/que-tipo-de-zhiyun-vs-dji-osmo-mobile-se-adapta-mejor-a-tus-necesidades/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 5.8
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/ranking-de-comparativa-entre-estabilizadores-para-celular-mas-recomendados-por-usuarios-profesionales/",
+      "path": "/comparativas-de-estabilizadores-para-celular/ranking-de-comparativa-entre-estabilizadores-para-celular-mas-recomendados-por-usuarios-profesionales/",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": "0.00%",
+      "position": 61.4
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/ranking-de-zhiyun-vs-dji-osmo-mobile-mas-recomendados-por-usuarios-profesionales/",
+      "path": "/comparativas-de-estabilizadores-para-celular/ranking-de-zhiyun-vs-dji-osmo-mobile-mas-recomendados-por-usuarios-profesionales/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 10.3
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-comparativa-entre-estabilizadores-para-celular-segun-su-desempeno-real/",
+      "path": "/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-comparativa-entre-estabilizadores-para-celular-segun-su-desempeno-real/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 13.9
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-diferencias-entre-gimbals-de-2-y-3-ejes-segun-su-desempeno-real/",
+      "path": "/comparativas-de-estabilizadores-para-celular/revision-tecnica-de-diferencias-entre-gimbals-de-2-y-3-ejes-segun-su-desempeno-real/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 6.8
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/tabla-comparativa-detallada-de-zhiyun-vs-dji-osmo-mobile-para-grabar-con-celular/",
+      "path": "/comparativas-de-estabilizadores-para-celular/tabla-comparativa-detallada-de-zhiyun-vs-dji-osmo-mobile-para-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": "0.00%",
+      "position": 9.3
+    },
+    {
+      "url": "https://celularestable.com/comparativas-de-estabilizadores-para-celular/vale-la-pena-invertir-en-diferencias-entre-gimbals-de-2-y-3-ejes-de-gama-alta/",
+      "path": "/comparativas-de-estabilizadores-para-celular/vale-la-pena-invertir-en-diferencias-entre-gimbals-de-2-y-3-ejes-de-gama-alta/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 5.7
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/aspectos-a-considerar-al-momento-de-paneos-profesionales-con-estabilizador-movil/",
+      "path": "/consejos-para-grabar-con-estabilizador/aspectos-a-considerar-al-momento-de-paneos-profesionales-con-estabilizador-movil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/como-dominar-la-tecnica-de-paneos-profesionales-con-estabilizador-movil-paso-a-paso/",
+      "path": "/consejos-para-grabar-con-estabilizador/como-dominar-la-tecnica-de-paneos-profesionales-con-estabilizador-movil-paso-a-paso/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/como-dominar-la-tecnica-de-uso-correcto-del-joystick-al-grabar-con-estabilizador-paso-a-paso/",
+      "path": "/consejos-para-grabar-con-estabilizador/como-dominar-la-tecnica-de-uso-correcto-del-joystick-al-grabar-con-estabilizador-paso-a-paso/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 20
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/como-lograr-que-consejos-para-grabar-caminando-con-estabilizador-se-vea-como-en-cine/",
+      "path": "/consejos-para-grabar-con-estabilizador/como-lograr-que-consejos-para-grabar-caminando-con-estabilizador-se-vea-como-en-cine/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/como-lograr-que-grabacion-de-camara-lenta-con-gimbal-se-vea-como-en-cine/",
+      "path": "/consejos-para-grabar-con-estabilizador/como-lograr-que-grabacion-de-camara-lenta-con-gimbal-se-vea-como-en-cine/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/como-lograr-que-tecnicas-de-grabacion-con-gimbal-para-celular-se-vea-como-en-cine/",
+      "path": "/consejos-para-grabar-con-estabilizador/como-lograr-que-tecnicas-de-grabacion-con-gimbal-para-celular-se-vea-como-en-cine/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/errores-comunes-al-intentar-tecnicas-de-grabacion-con-gimbal-para-celular-y-como-evitarlos/",
+      "path": "/consejos-para-grabar-con-estabilizador/errores-comunes-al-intentar-tecnicas-de-grabacion-con-gimbal-para-celular-y-como-evitarlos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/guia-completa-sobre-hacer-seguimiento-de-objetos-con-estabilizador-para-creadores-de-contenido/",
+      "path": "/consejos-para-grabar-con-estabilizador/guia-completa-sobre-hacer-seguimiento-de-objetos-con-estabilizador-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/por-que-es-importante-consejos-para-grabar-caminando-con-estabilizador-al-grabar-en-movimiento/",
+      "path": "/consejos-para-grabar-con-estabilizador/por-que-es-importante-consejos-para-grabar-caminando-con-estabilizador-al-grabar-en-movimiento/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 6.3
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/por-que-es-importante-grabar-tomas-fluidas-con-estabilizador-al-grabar-en-movimiento/",
+      "path": "/consejos-para-grabar-con-estabilizador/por-que-es-importante-grabar-tomas-fluidas-con-estabilizador-al-grabar-en-movimiento/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 27.2
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/por-que-es-importante-tecnicas-de-grabacion-con-gimbal-para-celular-al-grabar-en-movimiento/",
+      "path": "/consejos-para-grabar-con-estabilizador/por-que-es-importante-tecnicas-de-grabacion-con-gimbal-para-celular-al-grabar-en-movimiento/",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": "0.00%",
+      "position": 74.9
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/recomendaciones-de-expertos-sobre-movimientos-suaves-al-grabar-con-estabilizador-en-exteriores/",
+      "path": "/consejos-para-grabar-con-estabilizador/recomendaciones-de-expertos-sobre-movimientos-suaves-al-grabar-con-estabilizador-en-exteriores/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/secretos-para-lograr-hacer-seguimiento-de-objetos-con-estabilizador-con-estabilizador-movil/",
+      "path": "/consejos-para-grabar-con-estabilizador/secretos-para-lograr-hacer-seguimiento-de-objetos-con-estabilizador-con-estabilizador-movil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 48
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/secretos-para-lograr-uso-correcto-del-joystick-al-grabar-con-estabilizador-con-estabilizador-movil/",
+      "path": "/consejos-para-grabar-con-estabilizador/secretos-para-lograr-uso-correcto-del-joystick-al-grabar-con-estabilizador-con-estabilizador-movil/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-como-evitar-temblores-en-videos-con-celular-en-cualquier-lugar/",
+      "path": "/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-como-evitar-temblores-en-videos-con-celular-en-cualquier-lugar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-consejos-para-grabar-caminando-con-estabilizador-en-cualquier-lugar/",
+      "path": "/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-consejos-para-grabar-caminando-con-estabilizador-en-cualquier-lugar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-paneos-profesionales-con-estabilizador-movil-en-cualquier-lugar/",
+      "path": "/consejos-para-grabar-con-estabilizador/tecnicas-efectivas-para-lograr-paneos-profesionales-con-estabilizador-movil-en-cualquier-lugar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tips-profesionales-para-mejorar-en-tecnicas-de-grabacion-con-gimbal-para-celular-facilmente/",
+      "path": "/consejos-para-grabar-con-estabilizador/tips-profesionales-para-mejorar-en-tecnicas-de-grabacion-con-gimbal-para-celular-facilmente/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 14.5
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-consejos-para-grabar-caminando-con-estabilizador-con-resultados-pro/",
+      "path": "/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-consejos-para-grabar-caminando-con-estabilizador-con-resultados-pro/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-hacer-seguimiento-de-objetos-con-estabilizador-con-resultados-pro/",
+      "path": "/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-hacer-seguimiento-de-objetos-con-estabilizador-con-resultados-pro/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 21
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-movimientos-suaves-al-grabar-con-estabilizador-con-resultados-pro/",
+      "path": "/consejos-para-grabar-con-estabilizador/trucos-avanzados-para-movimientos-suaves-al-grabar-con-estabilizador-con-resultados-pro/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tutorial-detallado-para-principiantes-sobre-grabar-tomas-fluidas-con-estabilizador/",
+      "path": "/consejos-para-grabar-con-estabilizador/tutorial-detallado-para-principiantes-sobre-grabar-tomas-fluidas-con-estabilizador/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/consejos-para-grabar-con-estabilizador/tutorial-detallado-para-principiantes-sobre-tecnicas-de-grabacion-con-gimbal-para-celular/",
+      "path": "/consejos-para-grabar-con-estabilizador/tutorial-detallado-para-principiantes-sobre-tecnicas-de-grabacion-con-gimbal-para-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-estabilizar-mejor-tus-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-estabilizar-mejor-tus-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-estabilizar-mejor-tus-videos-de-aventura-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-estabilizar-mejor-tus-videos-de-aventura-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": "0.00%",
+      "position": 29.7
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-estabilizar-mejor-tus-videos-deportivos-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-estabilizar-mejor-tus-videos-deportivos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 13.9
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-estabilizar-mejor-tus-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-estabilizar-mejor-tus-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 30.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-estabilizar-mejor-tus-videos-para-tiktok-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-estabilizar-mejor-tus-videos-para-tiktok-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": "0.00%",
+      "position": 9.2
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-escenas-epicas-de-videos-de-aventura-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-escenas-epicas-de-videos-de-aventura-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-escenas-epicas-de-videos-para-tiktok-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-escenas-epicas-de-videos-para-tiktok-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-de-mascotas-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-videos-de-mascotas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-de-tutoriales-con-un-gimbal/",
+      "path": "/creatividad/como-grabar-videos-de-tutoriales-con-un-gimbal/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 38.2
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-de-viajes-con-estabilizadores/",
+      "path": "/creatividad/como-grabar-videos-de-viajes-con-estabilizadores/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 43.5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-grabar-videos-musicales-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-grabar-videos-musicales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-mejorar-la-calidad-de-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-mejorar-la-calidad-de-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 9.6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-mejorar-la-calidad-de-videos-de-viajes-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-mejorar-la-calidad-de-videos-de-viajes-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-mejorar-la-calidad-de-videos-deportivos-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-mejorar-la-calidad-de-videos-deportivos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-mejorar-la-calidad-de-videos-para-tiktok-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-mejorar-la-calidad-de-videos-para-tiktok-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 85
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-mejorar-la-calidad-de-vlogs-personales-con-estabilizador-de-celular/",
+      "path": "/creatividad/como-mejorar-la-calidad-de-vlogs-personales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 5.3
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-usar-un-gimbal-para-grabar-cortometrajes/",
+      "path": "/creatividad/como-usar-un-gimbal-para-grabar-cortometrajes/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 52.3
+    },
+    {
+      "url": "https://celularestable.com/creatividad/como-usar-un-gimbal-para-grabar-videos-educativos/",
+      "path": "/creatividad/como-usar-un-gimbal-para-grabar-videos-educativos/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 70.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/consejos-de-edicion-para-filmaciones-urbanas-con-estabilizador-de-celular/",
+      "path": "/creatividad/consejos-de-edicion-para-filmaciones-urbanas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/creatividad/consejos-de-edicion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/consejos-de-edicion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/creatividad/errores-que-debes-evitar-en-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "path": "/creatividad/errores-que-debes-evitar-en-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/errores-que-debes-evitar-en-videos-deportivos-con-estabilizador-de-celular/",
+      "path": "/creatividad/errores-que-debes-evitar-en-videos-deportivos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/creatividad/errores-que-debes-evitar-en-videos-para-youtube-con-estabilizador-de-celular/",
+      "path": "/creatividad/errores-que-debes-evitar-en-videos-para-youtube-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/creatividad/estabilizadores-para-proyectos-de-cine-independiente/",
+      "path": "/creatividad/estabilizadores-para-proyectos-de-cine-independiente/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 19
+    },
+    {
+      "url": "https://celularestable.com/creatividad/estabilizadores-para-videografia-deportiva/",
+      "path": "/creatividad/estabilizadores-para-videografia-deportiva/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 35.9
+    },
+    {
+      "url": "https://celularestable.com/creatividad/estabilizadores-para-videos-de-naturaleza-y-paisajes/",
+      "path": "/creatividad/estabilizadores-para-videos-de-naturaleza-y-paisajes/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": "0.00%",
+      "position": 43.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/estabilizadores-para-videos-de-tecnologia-y-gadgets/",
+      "path": "/creatividad/estabilizadores-para-videos-de-tecnologia-y-gadgets/",
+      "clicks": 0,
+      "impressions": 131,
+      "ctr": "0.00%",
+      "position": 70.1
+    },
+    {
+      "url": "https://celularestable.com/creatividad/grabacion-de-vlogs-con-estabilizadores/",
+      "path": "/creatividad/grabacion-de-vlogs-con-estabilizadores/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 84
+    },
+    {
+      "url": "https://celularestable.com/creatividad/ideas-creativas-para-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "path": "/creatividad/ideas-creativas-para-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/creatividad/ideas-creativas-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "path": "/creatividad/ideas-creativas-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/ideas-creativas-para-videos-deportivos-con-estabilizador-de-celular/",
+      "path": "/creatividad/ideas-creativas-para-videos-deportivos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/mejores-consejos-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "path": "/creatividad/mejores-consejos-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/mejores-consejos-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/mejores-consejos-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/creatividad/mejores-consejos-para-videos-para-tiktok-con-estabilizador-de-celular/",
+      "path": "/creatividad/mejores-consejos-para-videos-para-tiktok-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-filmaciones-urbanas-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-filmaciones-urbanas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 2.7
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 19
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-grabaciones-en-festivales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-tutoriales-de-cocina-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-tutoriales-de-cocina-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 10.5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-videos-de-aventura-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-videos-de-aventura-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/creatividad/tecnicas-profesionales-para-videos-musicales-con-estabilizador-de-celular/",
+      "path": "/creatividad/tecnicas-profesionales-para-videos-musicales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/creatividad/trucos-de-grabacion-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "path": "/creatividad/trucos-de-grabacion-para-grabaciones-de-conciertos-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": "0.00%",
+      "position": 8.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/trucos-de-grabacion-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "path": "/creatividad/trucos-de-grabacion-para-grabaciones-nocturnas-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/trucos-de-grabacion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "path": "/creatividad/trucos-de-grabacion-para-videos-en-la-naturaleza-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 2.8
+    },
+    {
+      "url": "https://celularestable.com/creatividad/trucos-de-grabacion-para-videos-musicales-con-estabilizador-de-celular/",
+      "path": "/creatividad/trucos-de-grabacion-para-videos-musicales-con-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/causas-comunes-de-por-que-desbalance-del-gimbal-durante-grabacion-y-como-solucionarlo/",
+      "path": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-desbalance-del-gimbal-durante-grabacion-y-como-solucionarlo/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": "0.00%",
+      "position": 5.5
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/causas-comunes-de-por-que-estabilizador-de-celular-vibra-y-como-solucionarlo/",
+      "path": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-estabilizador-de-celular-vibra-y-como-solucionarlo/",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": "0.00%",
+      "position": 7.9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/causas-comunes-de-por-que-ruido-extrano-en-estabilizador-de-celular-y-como-solucionarlo/",
+      "path": "/errores-comunes-y-soluciones/causas-comunes-de-por-que-ruido-extrano-en-estabilizador-de-celular-y-como-solucionarlo/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-evitar-que-desbalance-del-gimbal-durante-grabacion-al-grabar-con-celular/",
+      "path": "/errores-comunes-y-soluciones/como-evitar-que-desbalance-del-gimbal-durante-grabacion-al-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": "0.00%",
+      "position": 11.3
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-evitar-que-estabilizador-de-celular-vibra-al-grabar-con-celular/",
+      "path": "/errores-comunes-y-soluciones/como-evitar-que-estabilizador-de-celular-vibra-al-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-evitar-que-estabilizador-no-reconoce-el-celular-al-grabar-con-celular/",
+      "path": "/errores-comunes-y-soluciones/como-evitar-que-estabilizador-no-reconoce-el-celular-al-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-evitar-que-fallos-del-motor-del-estabilizador-movil-al-grabar-con-celular/",
+      "path": "/errores-comunes-y-soluciones/como-evitar-que-fallos-del-motor-del-estabilizador-movil-al-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 8.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-evitar-que-movimientos-bruscos-al-usar-estabilizador-al-grabar-con-celular/",
+      "path": "/errores-comunes-y-soluciones/como-evitar-que-movimientos-bruscos-al-usar-estabilizador-al-grabar-con-celular/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 6.2
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-desbalance-del-gimbal-durante-grabacion-constantemente/",
+      "path": "/errores-comunes-y-soluciones/como-reiniciar-tu-equipo-si-desbalance-del-gimbal-durante-grabacion-constantemente/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 12.9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/consejos-para-prevenir-que-gimbal-se-apaga-solo-en-tus-videos/",
+      "path": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-gimbal-se-apaga-solo-en-tus-videos/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 7.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/consejos-para-prevenir-que-ruido-extrano-en-estabilizador-de-celular-en-tus-videos/",
+      "path": "/errores-comunes-y-soluciones/consejos-para-prevenir-que-ruido-extrano-en-estabilizador-de-celular-en-tus-videos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-desbalance-del-gimbal-durante-grabacion-y-como-prevenirlos/",
+      "path": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-desbalance-del-gimbal-durante-grabacion-y-como-prevenirlos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-fallos-del-motor-del-estabilizador-movil-y-como-prevenirlos/",
+      "path": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-fallos-del-motor-del-estabilizador-movil-y-como-prevenirlos/",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": "0.00%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-ruido-extrano-en-estabilizador-de-celular-y-como-prevenirlos/",
+      "path": "/errores-comunes-y-soluciones/errores-comunes-que-provocan-que-ruido-extrano-en-estabilizador-de-celular-y-como-prevenirlos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-desbalance-del-gimbal-durante-grabacion-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-desbalance-del-gimbal-durante-grabacion-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 2.3
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-error-al-emparejar-estabilizador-con-app-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-error-al-emparejar-estabilizador-con-app-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-estabilizador-de-celular-vibra-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-estabilizador-de-celular-vibra-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": "0.00%",
+      "position": 9.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-fallos-del-motor-del-estabilizador-movil-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-fallos-del-motor-del-estabilizador-movil-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 8.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-movimientos-bruscos-al-usar-estabilizador-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-movimientos-bruscos-al-usar-estabilizador-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 7.2
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/es-normal-que-problemas-de-conexion-bluetooth-del-estabilizador-descubrelo-aqui/",
+      "path": "/errores-comunes-y-soluciones/es-normal-que-problemas-de-conexion-bluetooth-del-estabilizador-descubrelo-aqui/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-desbalance-del-gimbal-durante-grabacion-desde-casa/",
+      "path": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-desbalance-del-gimbal-durante-grabacion-desde-casa/",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": "0.00%",
+      "position": 9.1
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-error-al-emparejar-estabilizador-con-app-desde-casa/",
+      "path": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-error-al-emparejar-estabilizador-con-app-desde-casa/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-fallos-del-motor-del-estabilizador-movil-desde-casa/",
+      "path": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-fallos-del-motor-del-estabilizador-movil-desde-casa/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-ruido-extrano-en-estabilizador-de-celular-desde-casa/",
+      "path": "/errores-comunes-y-soluciones/guia-paso-a-paso-para-resolver-ruido-extrano-en-estabilizador-de-celular-desde-casa/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-desbalance-del-gimbal-durante-grabacion-en-minutos/",
+      "path": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-desbalance-del-gimbal-durante-grabacion-en-minutos/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": "0.00%",
+      "position": 7.2
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-error-al-emparejar-estabilizador-con-app-en-minutos/",
+      "path": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-error-al-emparejar-estabilizador-con-app-en-minutos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-estabilizador-de-celular-vibra-en-minutos/",
+      "path": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-estabilizador-de-celular-vibra-en-minutos/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 17.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-fallos-del-motor-del-estabilizador-movil-en-minutos/",
+      "path": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-fallos-del-motor-del-estabilizador-movil-en-minutos/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-movimientos-bruscos-al-usar-estabilizador-en-minutos/",
+      "path": "/errores-comunes-y-soluciones/pasos-para-detectar-y-solucionar-movimientos-bruscos-al-usar-estabilizador-en-minutos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/por-que-sucede-que-desbalance-del-gimbal-durante-grabacion-te-damos-la-respuesta/",
+      "path": "/errores-comunes-y-soluciones/por-que-sucede-que-desbalance-del-gimbal-durante-grabacion-te-damos-la-respuesta/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 5.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/por-que-sucede-que-fallos-del-motor-del-estabilizador-movil-te-damos-la-respuesta/",
+      "path": "/errores-comunes-y-soluciones/por-que-sucede-que-fallos-del-motor-del-estabilizador-movil-te-damos-la-respuesta/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 12.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/por-que-sucede-que-movimientos-bruscos-al-usar-estabilizador-te-damos-la-respuesta/",
+      "path": "/errores-comunes-y-soluciones/por-que-sucede-que-movimientos-bruscos-al-usar-estabilizador-te-damos-la-respuesta/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 19
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-desbalance-del-gimbal-durante-grabacion-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-desbalance-del-gimbal-durante-grabacion-en-medio-de-una-grabacion/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": "0.00%",
+      "position": 8.6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-error-al-emparejar-estabilizador-con-app-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-error-al-emparejar-estabilizador-con-app-en-medio-de-una-grabacion/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-de-celular-vibra-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-de-celular-vibra-en-medio-de-una-grabacion/",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": "0.00%",
+      "position": 19.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-no-reconoce-el-celular-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-estabilizador-no-reconoce-el-celular-en-medio-de-una-grabacion/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 11
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-hacer-cuando-gimbal-se-apaga-solo-en-medio-de-una-grabacion/",
+      "path": "/errores-comunes-y-soluciones/que-hacer-cuando-gimbal-se-apaga-solo-en-medio-de-una-grabacion/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-desbalance-del-gimbal-durante-grabacion-al-usarlo/",
+      "path": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-desbalance-del-gimbal-durante-grabacion-al-usarlo/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-gimbal-se-apaga-solo-al-usarlo/",
+      "path": "/errores-comunes-y-soluciones/que-revisar-primero-si-notas-que-gimbal-se-apaga-solo-al-usarlo/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-desbalance-del-gimbal-durante-grabacion-con-frecuencia/",
+      "path": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-desbalance-del-gimbal-durante-grabacion-con-frecuencia/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 16
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-fallos-del-motor-del-estabilizador-movil-con-frecuencia/",
+      "path": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-fallos-del-motor-del-estabilizador-movil-con-frecuencia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 13.5
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-problemas-de-conexion-bluetooth-del-estabilizador-con-frecuencia/",
+      "path": "/errores-comunes-y-soluciones/recomendaciones-de-mantenimiento-si-problemas-de-conexion-bluetooth-del-estabilizador-con-frecuencia/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 6.1
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/solucion-definitiva-cuando-desbalance-del-gimbal-durante-grabacion-con-cualquier-celular/",
+      "path": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-desbalance-del-gimbal-durante-grabacion-con-cualquier-celular/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": "0.00%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/solucion-definitiva-cuando-fallos-del-motor-del-estabilizador-movil-con-cualquier-celular/",
+      "path": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-fallos-del-motor-del-estabilizador-movil-con-cualquier-celular/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": "0.00%",
+      "position": 7.1
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/solucion-definitiva-cuando-gimbal-se-apaga-solo-con-cualquier-celular/",
+      "path": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-gimbal-se-apaga-solo-con-cualquier-celular/",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": "0.00%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/solucion-definitiva-cuando-problemas-de-conexion-bluetooth-del-estabilizador-con-cualquier-celular/",
+      "path": "/errores-comunes-y-soluciones/solucion-definitiva-cuando-problemas-de-conexion-bluetooth-del-estabilizador-con-cualquier-celular/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-de-celular-vibra-sin-previo-aviso/",
+      "path": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-de-celular-vibra-sin-previo-aviso/",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": "0.00%",
+      "position": 16.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-no-reconoce-el-celular-sin-previo-aviso/",
+      "path": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-estabilizador-no-reconoce-el-celular-sin-previo-aviso/",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": "0.00%",
+      "position": 6.8
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/soluciones-rapidas-cuando-fallos-del-motor-del-estabilizador-movil-sin-previo-aviso/",
+      "path": "/errores-comunes-y-soluciones/soluciones-rapidas-cuando-fallos-del-motor-del-estabilizador-movil-sin-previo-aviso/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 6.9
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-desbalance-del-gimbal-durante-grabacion-sin-herramientas/",
+      "path": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-desbalance-del-gimbal-durante-grabacion-sin-herramientas/",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": "0.00%",
+      "position": 7.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-no-reconoce-el-celular-sin-herramientas/",
+      "path": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-estabilizador-no-reconoce-el-celular-sin-herramientas/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": "0.00%",
+      "position": 6.4
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-fallos-del-motor-del-estabilizador-movil-sin-herramientas/",
+      "path": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-fallos-del-motor-del-estabilizador-movil-sin-herramientas/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 15.3
+    },
+    {
+      "url": "https://celularestable.com/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-gimbal-se-apaga-solo-sin-herramientas/",
+      "path": "/errores-comunes-y-soluciones/trucos-de-expertos-para-arreglar-gimbal-se-apaga-solo-sin-herramientas/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparacion-de-estabilizadores-buenos-y-asequibles-para-distintos-tipos-de-usuario/",
+      "path": "/estabilizadores-por-rango-de-precio/comparacion-de-estabilizadores-buenos-y-asequibles-para-distintos-tipos-de-usuario/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparacion-de-estabilizadores-para-celular-menos-de-500-soles-para-distintos-tipos-de-usuario/",
+      "path": "/estabilizadores-por-rango-de-precio/comparacion-de-estabilizadores-para-celular-menos-de-500-soles-para-distintos-tipos-de-usuario/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 10.8
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparacion-de-gimbals-para-celular-con-mejor-rendimiento-precio-para-distintos-tipos-de-usuario/",
+      "path": "/estabilizadores-por-rango-de-precio/comparacion-de-gimbals-para-celular-con-mejor-rendimiento-precio-para-distintos-tipos-de-usuario/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 34.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-de-bajo-costo-para-distintos-tipos-de-usuario/",
+      "path": "/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-de-bajo-costo-para-distintos-tipos-de-usuario/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 48.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-por-menos-de-200-soles-para-distintos-tipos-de-usuario/",
+      "path": "/estabilizadores-por-rango-de-precio/comparacion-de-mejores-estabilizadores-por-menos-de-200-soles-para-distintos-tipos-de-usuario/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 70
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparativa-entre-estabilizadores-calidad-precio-para-creadores-mas-valorados/",
+      "path": "/estabilizadores-por-rango-de-precio/comparativa-entre-estabilizadores-calidad-precio-para-creadores-mas-valorados/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/comparativa-entre-estabilizadores-para-celular-menos-de-500-soles-mas-valorados/",
+      "path": "/estabilizadores-por-rango-de-precio/comparativa-entre-estabilizadores-para-celular-menos-de-500-soles-mas-valorados/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 10.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/consejos-para-encontrar-estabilizadores-buenos-y-asequibles-sin-gastar-de-mas/",
+      "path": "/estabilizadores-por-rango-de-precio/consejos-para-encontrar-estabilizadores-buenos-y-asequibles-sin-gastar-de-mas/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 2
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/consejos-para-encontrar-mejores-estabilizadores-de-bajo-costo-sin-gastar-de-mas/",
+      "path": "/estabilizadores-por-rango-de-precio/consejos-para-encontrar-mejores-estabilizadores-de-bajo-costo-sin-gastar-de-mas/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 35.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/consejos-para-encontrar-que-estabilizador-comprar-con-presupuesto-limitado-sin-gastar-de-mas/",
+      "path": "/estabilizadores-por-rango-de-precio/consejos-para-encontrar-que-estabilizador-comprar-con-presupuesto-limitado-sin-gastar-de-mas/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-estabilizadores-calidad-precio-para-creadores-disponibles/",
+      "path": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-estabilizadores-calidad-precio-para-creadores-disponibles/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 55
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-estabilizadores-gama-media-recomendados-disponibles/",
+      "path": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-estabilizadores-gama-media-recomendados-disponibles/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 9.6
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-opciones-economicas-en-estabilizadores-para-moviles-disponibles/",
+      "path": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-opciones-economicas-en-estabilizadores-para-moviles-disponibles/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 33.7
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-que-estabilizador-comprar-con-presupuesto-limitado-disponibles/",
+      "path": "/estabilizadores-por-rango-de-precio/cual-es-el-mejor-entre-los-que-estabilizador-comprar-con-presupuesto-limitado-disponibles/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/donde-comprar-estabilizadores-buenos-y-asequibles-sin-perder-calidad/",
+      "path": "/estabilizadores-por-rango-de-precio/donde-comprar-estabilizadores-buenos-y-asequibles-sin-perder-calidad/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/donde-comprar-opciones-economicas-en-estabilizadores-para-moviles-sin-perder-calidad/",
+      "path": "/estabilizadores-por-rango-de-precio/donde-comprar-opciones-economicas-en-estabilizadores-para-moviles-sin-perder-calidad/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 15
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/guia-de-estabilizadores-baratos-para-celular-recomendados-para-grabar/",
+      "path": "/estabilizadores-por-rango-de-precio/guia-de-estabilizadores-baratos-para-celular-recomendados-para-grabar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 68
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/guia-de-estabilizadores-para-celular-menos-de-500-soles-recomendados-para-grabar/",
+      "path": "/estabilizadores-por-rango-de-precio/guia-de-estabilizadores-para-celular-menos-de-500-soles-recomendados-para-grabar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 19
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/guia-de-gimbals-profesionales-de-gama-alta-recomendados-para-grabar/",
+      "path": "/estabilizadores-por-rango-de-precio/guia-de-gimbals-profesionales-de-gama-alta-recomendados-para-grabar/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.6
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/guia-de-que-estabilizador-comprar-con-presupuesto-limitado-recomendados-para-grabar/",
+      "path": "/estabilizadores-por-rango-de-precio/guia-de-que-estabilizador-comprar-con-presupuesto-limitado-recomendados-para-grabar/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-estabilizadores-buenos-y-asequibles-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-estabilizadores-buenos-y-asequibles-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-estabilizadores-calidad-precio-para-creadores-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-estabilizadores-calidad-precio-para-creadores-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 64
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-estabilizadores-gama-media-recomendados-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-estabilizadores-gama-media-recomendados-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 8.3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-gimbals-economicos-para-grabar-videos-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-gimbals-economicos-para-grabar-videos-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5.3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-gimbals-para-celular-con-mejor-rendimiento-precio-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-gimbals-para-celular-con-mejor-rendimiento-precio-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 18
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-mejores-estabilizadores-por-menos-de-200-soles-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-mejores-estabilizadores-por-menos-de-200-soles-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 69.3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/los-opciones-economicas-en-estabilizadores-para-moviles-mas-recomendados-por-expertos/",
+      "path": "/estabilizadores-por-rango-de-precio/los-opciones-economicas-en-estabilizadores-para-moviles-mas-recomendados-por-expertos/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 12.6
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-baratos-para-celular-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-baratos-para-celular-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 96
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-buenos-y-asequibles-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-buenos-y-asequibles-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 50
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-calidad-precio-para-creadores-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-calidad-precio-para-creadores-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 23.6
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-para-celular-menos-de-500-soles-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-estabilizadores-para-celular-menos-de-500-soles-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-gimbals-economicos-para-grabar-videos-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-gimbals-economicos-para-grabar-videos-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 55.9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-gimbals-profesionales-de-gama-alta-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-gimbals-profesionales-de-gama-alta-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 9.3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ranking-actualizado-de-mejores-estabilizadores-por-menos-de-200-soles-para-creadores-de-contenido/",
+      "path": "/estabilizadores-por-rango-de-precio/ranking-actualizado-de-mejores-estabilizadores-por-menos-de-200-soles-para-creadores-de-contenido/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 51.4
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/recomendaciones-practicas-de-estabilizadores-buenos-y-asequibles-para-cada-rango-de-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/recomendaciones-practicas-de-estabilizadores-buenos-y-asequibles-para-cada-rango-de-precio/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/recomendaciones-practicas-de-estabilizadores-calidad-precio-para-creadores-para-cada-rango-de-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/recomendaciones-practicas-de-estabilizadores-calidad-precio-para-creadores-para-cada-rango-de-precio/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/review-de-los-estabilizadores-calidad-precio-para-creadores-mas-equilibrados-en-calidad-y-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/review-de-los-estabilizadores-calidad-precio-para-creadores-mas-equilibrados-en-calidad-y-precio/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 97
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/review-de-los-mejores-estabilizadores-de-bajo-costo-mas-equilibrados-en-calidad-y-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/review-de-los-mejores-estabilizadores-de-bajo-costo-mas-equilibrados-en-calidad-y-precio/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 33
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-gama-media-recomendados/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-gama-media-recomendados/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-mas-vendidos-por-rango-de-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-mas-vendidos-por-rango-de-precio/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-para-celular-menos-de-500-soles/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-estabilizadores-para-celular-menos-de-500-soles/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 74.9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-gimbals-para-celular-con-mejor-rendimiento-precio/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-gimbals-para-celular-con-mejor-rendimiento-precio/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 21.5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-mejores-estabilizadores-de-bajo-costo/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-mejores-estabilizadores-de-bajo-costo/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-opciones-economicas-en-estabilizadores-para-moviles/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-opciones-economicas-en-estabilizadores-para-moviles/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-que-estabilizador-comprar-con-presupuesto-limitado/",
+      "path": "/estabilizadores-por-rango-de-precio/todo-lo-que-debes-saber-antes-de-elegir-que-estabilizador-comprar-con-presupuesto-limitado/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/top-opciones-de-gimbals-para-celular-con-mejor-rendimiento-precio-para-grabaciones-en-movimiento/",
+      "path": "/estabilizadores-por-rango-de-precio/top-opciones-de-gimbals-para-celular-con-mejor-rendimiento-precio-para-grabaciones-en-movimiento/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 2
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-de-bajo-costo-para-grabaciones-en-movimiento/",
+      "path": "/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-de-bajo-costo-para-grabaciones-en-movimiento/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-por-menos-de-200-soles-para-grabaciones-en-movimiento/",
+      "path": "/estabilizadores-por-rango-de-precio/top-opciones-de-mejores-estabilizadores-por-menos-de-200-soles-para-grabaciones-en-movimiento/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 65
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/top-opciones-de-opciones-economicas-en-estabilizadores-para-moviles-para-grabaciones-en-movimiento/",
+      "path": "/estabilizadores-por-rango-de-precio/top-opciones-de-opciones-economicas-en-estabilizadores-para-moviles-para-grabaciones-en-movimiento/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-estabilizadores-gama-media-recomendados-baratos/",
+      "path": "/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-estabilizadores-gama-media-recomendados-baratos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-estabilizadores-mas-vendidos-por-rango-de-precio-baratos/",
+      "path": "/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-estabilizadores-mas-vendidos-por-rango-de-precio-baratos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-opciones-economicas-en-estabilizadores-para-moviles-baratos/",
+      "path": "/estabilizadores-por-rango-de-precio/vale-la-pena-invertir-en-opciones-economicas-en-estabilizadores-para-moviles-baratos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 11.3
+    },
+    {
+      "url": "https://celularestable.com/estabilizadores-por-rango-de-precio/ventajas-de-elegir-estabilizadores-para-celular-menos-de-500-soles-segun-tu-presupuesto/",
+      "path": "/estabilizadores-por-rango-de-precio/ventajas-de-elegir-estabilizadores-para-celular-menos-de-500-soles-segun-tu-presupuesto/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/guias/como-balancear-estabilizador-de-celular-correctamente-paso-a-paso-sin-errores/",
+      "path": "/guias/como-balancear-estabilizador-de-celular-correctamente-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 8.1
+    },
+    {
+      "url": "https://celularestable.com/guias/como-conectar-estabilizador-al-celular-via-bluetooth-paso-a-paso-sin-errores/",
+      "path": "/guias/como-conectar-estabilizador-al-celular-via-bluetooth-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 9.8
+    },
+    {
+      "url": "https://celularestable.com/guias/como-controlar-estabilizador-desde-aplicacion-movil-paso-a-paso-sin-errores/",
+      "path": "/guias/como-controlar-estabilizador-desde-aplicacion-movil-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/como-solucionar-problemas-de-conexion-del-estabilizador-paso-a-paso-sin-errores/",
+      "path": "/guias/como-solucionar-problemas-de-conexion-del-estabilizador-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 8.9
+    },
+    {
+      "url": "https://celularestable.com/guias/como-usar-estabilizador-en-modo-seguimiento-paso-a-paso-sin-errores/",
+      "path": "/guias/como-usar-estabilizador-en-modo-seguimiento-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/guias/como-usar-gimbal-para-grabacion-en-movimiento-paso-a-paso-sin-errores/",
+      "path": "/guias/como-usar-gimbal-para-grabacion-en-movimiento-paso-a-paso-sin-errores/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 69
+    },
+    {
+      "url": "https://celularestable.com/guias/configuracion-ideal-para-balancear-estabilizador-de-celular-correctamente-segun-tu-dispositivo/",
+      "path": "/guias/configuracion-ideal-para-balancear-estabilizador-de-celular-correctamente-segun-tu-dispositivo/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/configuracion-ideal-para-conectar-estabilizador-al-celular-via-bluetooth-segun-tu-dispositivo/",
+      "path": "/guias/configuracion-ideal-para-conectar-estabilizador-al-celular-via-bluetooth-segun-tu-dispositivo/",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": "0.00%",
+      "position": 8.6
+    },
+    {
+      "url": "https://celularestable.com/guias/configuracion-ideal-para-usar-estabilizador-en-modo-seguimiento-segun-tu-dispositivo/",
+      "path": "/guias/configuracion-ideal-para-usar-estabilizador-en-modo-seguimiento-segun-tu-dispositivo/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 10.6
+    },
+    {
+      "url": "https://celularestable.com/guias/configuracion-ideal-para-usar-joystick-del-estabilizador-para-celular-segun-tu-dispositivo/",
+      "path": "/guias/configuracion-ideal-para-usar-joystick-del-estabilizador-para-celular-segun-tu-dispositivo/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-actualizar-estabilizador-de-celular-con-app-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-actualizar-estabilizador-de-celular-con-app-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-balancear-estabilizador-de-celular-correctamente-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-balancear-estabilizador-de-celular-correctamente-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 5.7
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-conectar-estabilizador-al-celular-via-bluetooth-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-conectar-estabilizador-al-celular-via-bluetooth-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.4
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-controlar-estabilizador-desde-aplicacion-movil-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-controlar-estabilizador-desde-aplicacion-movil-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 13
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-emparejar-gimbal-con-telefono-android-o-iphone-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-emparejar-gimbal-con-telefono-android-o-iphone-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 10.8
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-manual-de-uso-de-estabilizador-movil-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-manual-de-uso-de-estabilizador-movil-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 15.4
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-solucionar-problemas-de-conexion-del-estabilizador-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-solucionar-problemas-de-conexion-del-estabilizador-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 7.5
+    },
+    {
+      "url": "https://celularestable.com/guias/consejos-esenciales-para-usar-estabilizador-en-modo-seguimiento-si-eres-principiante/",
+      "path": "/guias/consejos-esenciales-para-usar-estabilizador-en-modo-seguimiento-si-eres-principiante/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 13.4
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-ajustar-sensibilidad-del-estabilizador-de-celular-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-ajustar-sensibilidad-del-estabilizador-de-celular-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-conectar-estabilizador-al-celular-via-bluetooth-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-conectar-estabilizador-al-celular-via-bluetooth-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 5
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-controlar-estabilizador-desde-aplicacion-movil-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-controlar-estabilizador-desde-aplicacion-movil-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 9.7
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-emparejar-gimbal-con-telefono-android-o-iphone-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-emparejar-gimbal-con-telefono-android-o-iphone-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-solucionar-problemas-de-conexion-del-estabilizador-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-solucionar-problemas-de-conexion-del-estabilizador-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 8.7
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-usar-estabilizador-en-modo-seguimiento-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-usar-estabilizador-en-modo-seguimiento-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/guias/cual-es-la-mejor-forma-de-usar-joystick-del-estabilizador-para-celular-sin-complicaciones/",
+      "path": "/guias/cual-es-la-mejor-forma-de-usar-joystick-del-estabilizador-para-celular-sin-complicaciones/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-actualizar-estabilizador-de-celular-con-app-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-actualizar-estabilizador-de-celular-con-app-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 5.7
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-balancear-estabilizador-de-celular-correctamente-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-balancear-estabilizador-de-celular-correctamente-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-configurar-estabilizador-para-celular-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-configurar-estabilizador-para-celular-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": "0.00%",
+      "position": 11.7
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-emparejar-gimbal-con-telefono-android-o-iphone-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-emparejar-gimbal-con-telefono-android-o-iphone-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 6.9
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-manual-de-uso-de-estabilizador-movil-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-manual-de-uso-de-estabilizador-movil-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-usar-estabilizador-en-modo-seguimiento-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-usar-estabilizador-en-modo-seguimiento-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 7.4
+    },
+    {
+      "url": "https://celularestable.com/guias/errores-comunes-al-usar-joystick-del-estabilizador-para-celular-y-como-solucionarlos/",
+      "path": "/guias/errores-comunes-al-usar-joystick-del-estabilizador-para-celular-y-como-solucionarlos/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 7.1
+    },
+    {
+      "url": "https://celularestable.com/guias/es-dificil-actualizar-estabilizador-de-celular-con-app-te-explicamos-como-hacerlo-facil/",
+      "path": "/guias/es-dificil-actualizar-estabilizador-de-celular-con-app-te-explicamos-como-hacerlo-facil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/guias/es-dificil-balancear-estabilizador-de-celular-correctamente-te-explicamos-como-hacerlo-facil/",
+      "path": "/guias/es-dificil-balancear-estabilizador-de-celular-correctamente-te-explicamos-como-hacerlo-facil/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/guias/es-dificil-emparejar-gimbal-con-telefono-android-o-iphone-te-explicamos-como-hacerlo-facil/",
+      "path": "/guias/es-dificil-emparejar-gimbal-con-telefono-android-o-iphone-te-explicamos-como-hacerlo-facil/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/guias/es-dificil-solucionar-problemas-de-conexion-del-estabilizador-te-explicamos-como-hacerlo-facil/",
+      "path": "/guias/es-dificil-solucionar-problemas-de-conexion-del-estabilizador-te-explicamos-como-hacerlo-facil/",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": "0.00%",
+      "position": 7.2
+    },
+    {
+      "url": "https://celularestable.com/guias/es-dificil-usar-estabilizador-en-modo-seguimiento-te-explicamos-como-hacerlo-facil/",
+      "path": "/guias/es-dificil-usar-estabilizador-en-modo-seguimiento-te-explicamos-como-hacerlo-facil/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 5.5
+    },
+    {
+      "url": "https://celularestable.com/guias/estabilizadores-para-grabacion-en-4k/",
+      "path": "/guias/estabilizadores-para-grabacion-en-4k/",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": "0.00%",
+      "position": 50.8
+    },
+    {
+      "url": "https://celularestable.com/guias/gimbals-con-conectividad-bluetooth/",
+      "path": "/guias/gimbals-con-conectividad-bluetooth/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": "0.00%",
+      "position": 35.8
+    },
+    {
+      "url": "https://celularestable.com/guias/gimbals-ideales-para-principiantes/",
+      "path": "/guias/gimbals-ideales-para-principiantes/",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": "0.00%",
+      "position": 45.4
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-actualizar-estabilizador-de-celular-con-app-en-casa/",
+      "path": "/guias/guia-completa-para-actualizar-estabilizador-de-celular-con-app-en-casa/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 7.6
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-controlar-estabilizador-desde-aplicacion-movil-en-casa/",
+      "path": "/guias/guia-completa-para-controlar-estabilizador-desde-aplicacion-movil-en-casa/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-solucionar-problemas-de-conexion-del-estabilizador-en-casa/",
+      "path": "/guias/guia-completa-para-solucionar-problemas-de-conexion-del-estabilizador-en-casa/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 10.2
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-completa-para-usar-gimbal-para-grabacion-en-movimiento-en-casa/",
+      "path": "/guias/guia-completa-para-usar-gimbal-para-grabacion-en-movimiento-en-casa/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 32.2
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-actualizar-estabilizador-de-celular-con-app-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-actualizar-estabilizador-de-celular-con-app-correctamente/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 3
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-balancear-estabilizador-de-celular-correctamente-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-balancear-estabilizador-de-celular-correctamente-correctamente/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-configurar-estabilizador-para-celular-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-configurar-estabilizador-para-celular-correctamente/",
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": "0.00%",
+      "position": 17
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-emparejar-gimbal-con-telefono-android-o-iphone-correctamente/",
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": "0.00%",
+      "position": 8.2
+    },
+    {
+      "url": "https://celularestable.com/guias/guia-practica-sobre-como-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+      "path": "/guias/guia-practica-sobre-como-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": "0.00%",
+      "position": 8.7
+    },
+    {
+      "url": "https://celularestable.com/guias/los-estabilizadores-mas-economicos-del-mercado/",
+      "path": "/guias/los-estabilizadores-mas-economicos-del-mercado/",
+      "clicks": 0,
+      "impressions": 134,
+      "ctr": "0.00%",
+      "position": 50.5
+    },
+    {
+      "url": "https://celularestable.com/guias/mejores-gimbals-para-vloggers/",
+      "path": "/guias/mejores-gimbals-para-vloggers/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": "0.00%",
+      "position": 58.6
+    },
+    {
+      "url": "https://celularestable.com/guias/pasos-clave-para-actualizar-estabilizador-de-celular-con-app-en-minutos/",
+      "path": "/guias/pasos-clave-para-actualizar-estabilizador-de-celular-con-app-en-minutos/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/guias/pasos-clave-para-conectar-estabilizador-al-celular-via-bluetooth-en-minutos/",
+      "path": "/guias/pasos-clave-para-conectar-estabilizador-al-celular-via-bluetooth-en-minutos/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4.5
+    },
+    {
+      "url": "https://celularestable.com/guias/pasos-clave-para-configurar-estabilizador-para-celular-en-minutos/",
+      "path": "/guias/pasos-clave-para-configurar-estabilizador-para-celular-en-minutos/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": "0.00%",
+      "position": 34.7
+    },
+    {
+      "url": "https://celularestable.com/guias/pasos-clave-para-controlar-estabilizador-desde-aplicacion-movil-en-minutos/",
+      "path": "/guias/pasos-clave-para-controlar-estabilizador-desde-aplicacion-movil-en-minutos/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 6.7
+    },
+    {
+      "url": "https://celularestable.com/guias/pasos-clave-para-solucionar-problemas-de-conexion-del-estabilizador-en-minutos/",
+      "path": "/guias/pasos-clave-para-solucionar-problemas-de-conexion-del-estabilizador-en-minutos/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/guias/que-estabilizador-de-celular-es-bueno/",
+      "path": "/guias/que-estabilizador-de-celular-es-bueno/",
+      "clicks": 0,
+      "impressions": 219,
+      "ctr": "0.00%",
+      "position": 75.9
+    },
+    {
+      "url": "https://celularestable.com/guias/que-gimbal-comprar-para-grabar-videos/",
+      "path": "/guias/que-gimbal-comprar-para-grabar-videos/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 10
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-ajustar-sensibilidad-del-estabilizador-de-celular-correctamente/",
+      "path": "/guias/que-necesitas-para-ajustar-sensibilidad-del-estabilizador-de-celular-correctamente/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 7.3
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-balancear-estabilizador-de-celular-correctamente-correctamente/",
+      "path": "/guias/que-necesitas-para-balancear-estabilizador-de-celular-correctamente-correctamente/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": "0.00%",
+      "position": 7.9
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-configurar-estabilizador-para-celular-correctamente/",
+      "path": "/guias/que-necesitas-para-configurar-estabilizador-para-celular-correctamente/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 9.7
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-controlar-estabilizador-desde-aplicacion-movil-correctamente/",
+      "path": "/guias/que-necesitas-para-controlar-estabilizador-desde-aplicacion-movil-correctamente/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 11
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+      "path": "/guias/que-necesitas-para-solucionar-problemas-de-conexion-del-estabilizador-correctamente/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 16.3
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-usar-estabilizador-en-modo-seguimiento-correctamente/",
+      "path": "/guias/que-necesitas-para-usar-estabilizador-en-modo-seguimiento-correctamente/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 6.8
+    },
+    {
+      "url": "https://celularestable.com/guias/que-necesitas-para-usar-gimbal-para-grabacion-en-movimiento-correctamente/",
+      "path": "/guias/que-necesitas-para-usar-gimbal-para-grabacion-en-movimiento-correctamente/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 9.2
+    },
+    {
+      "url": "https://celularestable.com/guias/recomendaciones-antes-de-configurar-estabilizador-para-celular-por-primera-vez/",
+      "path": "/guias/recomendaciones-antes-de-configurar-estabilizador-para-celular-por-primera-vez/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 20.2
+    },
+    {
+      "url": "https://celularestable.com/guias/recomendaciones-antes-de-emparejar-gimbal-con-telefono-android-o-iphone-por-primera-vez/",
+      "path": "/guias/recomendaciones-antes-de-emparejar-gimbal-con-telefono-android-o-iphone-por-primera-vez/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/guias/recomendaciones-antes-de-manual-de-uso-de-estabilizador-movil-por-primera-vez/",
+      "path": "/guias/recomendaciones-antes-de-manual-de-uso-de-estabilizador-movil-por-primera-vez/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/guias/recomendaciones-antes-de-usar-estabilizador-en-modo-seguimiento-por-primera-vez/",
+      "path": "/guias/recomendaciones-antes-de-usar-estabilizador-en-modo-seguimiento-por-primera-vez/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-actualizar-estabilizador-de-celular-con-app/",
+      "path": "/guias/solucion-rapida-para-fallos-al-actualizar-estabilizador-de-celular-con-app/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 2
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-balancear-estabilizador-de-celular-correctamente/",
+      "path": "/guias/solucion-rapida-para-fallos-al-balancear-estabilizador-de-celular-correctamente/",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": "0.00%",
+      "position": 6.3
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-controlar-estabilizador-desde-aplicacion-movil/",
+      "path": "/guias/solucion-rapida-para-fallos-al-controlar-estabilizador-desde-aplicacion-movil/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": "0.00%",
+      "position": 9.9
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-manual-de-uso-de-estabilizador-movil/",
+      "path": "/guias/solucion-rapida-para-fallos-al-manual-de-uso-de-estabilizador-movil/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 6.9
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-solucionar-problemas-de-conexion-del-estabilizador/",
+      "path": "/guias/solucion-rapida-para-fallos-al-solucionar-problemas-de-conexion-del-estabilizador/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 9.3
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-usar-estabilizador-en-modo-seguimiento/",
+      "path": "/guias/solucion-rapida-para-fallos-al-usar-estabilizador-en-modo-seguimiento/",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": "0.00%",
+      "position": 7.4
+    },
+    {
+      "url": "https://celularestable.com/guias/solucion-rapida-para-fallos-al-usar-joystick-del-estabilizador-para-celular/",
+      "path": "/guias/solucion-rapida-para-fallos-al-usar-joystick-del-estabilizador-para-celular/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": "0.00%",
+      "position": 8.3
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-balancear-estabilizador-de-celular-correctamente-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-balancear-estabilizador-de-celular-correctamente-desde-cero/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-como-usar-estabilizador-de-tres-ejes-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-como-usar-estabilizador-de-tres-ejes-desde-cero/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 47.8
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-conectar-estabilizador-al-celular-via-bluetooth-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-conectar-estabilizador-al-celular-via-bluetooth-desde-cero/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": "0.00%",
+      "position": 7.6
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-configurar-estabilizador-para-celular-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-configurar-estabilizador-para-celular-desde-cero/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.6
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-controlar-estabilizador-desde-aplicacion-movil-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-controlar-estabilizador-desde-aplicacion-movil-desde-cero/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 1
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-emparejar-gimbal-con-telefono-android-o-iphone-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-emparejar-gimbal-con-telefono-android-o-iphone-desde-cero/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": "0.00%",
+      "position": 9.9
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-solucionar-problemas-de-conexion-del-estabilizador-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-solucionar-problemas-de-conexion-del-estabilizador-desde-cero/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 7.7
+    },
+    {
+      "url": "https://celularestable.com/guias/todo-lo-que-debes-saber-para-usar-estabilizador-en-modo-seguimiento-desde-cero/",
+      "path": "/guias/todo-lo-que-debes-saber-para-usar-estabilizador-en-modo-seguimiento-desde-cero/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6.4
+    },
+    {
+      "url": "https://celularestable.com/guias/trucos-para-actualizar-estabilizador-de-celular-con-app-como-un-profesional/",
+      "path": "/guias/trucos-para-actualizar-estabilizador-de-celular-con-app-como-un-profesional/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6.5
+    },
+    {
+      "url": "https://celularestable.com/guias/trucos-para-balancear-estabilizador-de-celular-correctamente-como-un-profesional/",
+      "path": "/guias/trucos-para-balancear-estabilizador-de-celular-correctamente-como-un-profesional/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/guias/trucos-para-como-usar-estabilizador-de-tres-ejes-como-un-profesional/",
+      "path": "/guias/trucos-para-como-usar-estabilizador-de-tres-ejes-como-un-profesional/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 8.3
+    },
+    {
+      "url": "https://celularestable.com/guias/trucos-para-controlar-estabilizador-desde-aplicacion-movil-como-un-profesional/",
+      "path": "/guias/trucos-para-controlar-estabilizador-desde-aplicacion-movil-como-un-profesional/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-actualizar-estabilizador-de-celular-con-app-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-actualizar-estabilizador-de-celular-con-app-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-balancear-estabilizador-de-celular-correctamente-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-balancear-estabilizador-de-celular-correctamente-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-controlar-estabilizador-desde-aplicacion-movil-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-controlar-estabilizador-desde-aplicacion-movil-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 16.1
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-emparejar-gimbal-con-telefono-android-o-iphone-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-emparejar-gimbal-con-telefono-android-o-iphone-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 9
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-manual-de-uso-de-estabilizador-movil-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-manual-de-uso-de-estabilizador-movil-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 11.7
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-usar-estabilizador-en-modo-seguimiento-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-usar-estabilizador-en-modo-seguimiento-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 4
+    },
+    {
+      "url": "https://celularestable.com/guias/tutorial-basico-para-usar-joystick-del-estabilizador-para-celular-sin-necesidad-de-experiencia/",
+      "path": "/guias/tutorial-basico-para-usar-joystick-del-estabilizador-para-celular-sin-necesidad-de-experiencia/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 7
+    },
+    {
+      "url": "https://celularestable.com/hola-hablamos/",
+      "path": "/hola-hablamos/",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": "0.00%",
+      "position": 4.9
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/avances-recientes-en-estabilizacion-de-video/",
+      "path": "/innovaciones/avances-recientes-en-estabilizacion-de-video/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 72.9
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/como-funciona-un-estabilizador-de-tres-ejes/",
+      "path": "/innovaciones/como-funciona-un-estabilizador-de-tres-ejes/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 12
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/el-futuro-de-los-estabilizadores-en-dispositivos-moviles/",
+      "path": "/innovaciones/el-futuro-de-los-estabilizadores-en-dispositivos-moviles/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 8
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-compatibilidad-vr/",
+      "path": "/innovaciones/estabilizadores-con-compatibilidad-vr/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 11
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-control-por-gestos/",
+      "path": "/innovaciones/estabilizadores-con-control-por-gestos/",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": "0.00%",
+      "position": 62.6
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-gps-incorporado/",
+      "path": "/innovaciones/estabilizadores-con-gps-incorporado/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": "0.00%",
+      "position": 22.1
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-inteligencia-artificial/",
+      "path": "/innovaciones/estabilizadores-con-inteligencia-artificial/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 22.6
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-realidad-aumentada/",
+      "path": "/innovaciones/estabilizadores-con-realidad-aumentada/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 3
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/estabilizadores-con-soporte-para-aplicaciones-moviles/",
+      "path": "/innovaciones/estabilizadores-con-soporte-para-aplicaciones-moviles/",
+      "clicks": 0,
+      "impressions": 390,
+      "ctr": "0.00%",
+      "position": 67.8
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/funciones-de-estabilizacion-en-smartphones-modernos/",
+      "path": "/innovaciones/funciones-de-estabilizacion-en-smartphones-modernos/",
+      "clicks": 0,
+      "impressions": 69,
+      "ctr": "0.00%",
+      "position": 39.2
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/gimbals-con-integracion-a-redes-sociales/",
+      "path": "/innovaciones/gimbals-con-integracion-a-redes-sociales/",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": "0.00%",
+      "position": 60.1
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/impacto-de-la-estabilizacion-en-la-calidad-de-video/",
+      "path": "/innovaciones/impacto-de-la-estabilizacion-en-la-calidad-de-video/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 27.8
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/innovaciones-en-gimbals-para-videografia/",
+      "path": "/innovaciones/innovaciones-en-gimbals-para-videografia/",
+      "clicks": 0,
+      "impressions": 63,
+      "ctr": "0.00%",
+      "position": 73.5
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/la-evolucion-de-los-gimbals-en-la-ultima-decada/",
+      "path": "/innovaciones/la-evolucion-de-los-gimbals-en-la-ultima-decada/",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": "0.00%",
+      "position": 10.3
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/que-es-un-gimbal-y-para-que-sirve/",
+      "path": "/innovaciones/que-es-un-gimbal-y-para-que-sirve/",
+      "clicks": 0,
+      "impressions": 546,
+      "ctr": "0.00%",
+      "position": 57.4
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/tecnologia-de-seguimiento-facial-en-estabilizadores/",
+      "path": "/innovaciones/tecnologia-de-seguimiento-facial-en-estabilizadores/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 26.8
+    },
+    {
+      "url": "https://celularestable.com/innovaciones/tecnologia-detras-de-los-estabilizadores-de-imagen/",
+      "path": "/innovaciones/tecnologia-detras-de-los-estabilizadores-de-imagen/",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": "0.00%",
+      "position": 62.7
+    },
+    {
+      "url": "https://celularestable.com/politica-de-cookies/",
+      "path": "/politica-de-cookies/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": "0.00%",
+      "position": 11
+    },
+    {
+      "url": "https://celularestable.com/privacy-policy/",
+      "path": "/privacy-policy/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": "0.00%",
+      "position": 3
+    },
+    {
+      "url": "https://celularestable.com/problemas/como-evitar-el-sobrecalentamiento-en-estabilizadores/",
+      "path": "/problemas/como-evitar-el-sobrecalentamiento-en-estabilizadores/",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": "0.00%",
+      "position": 14.3
+    },
+    {
+      "url": "https://celularestable.com/problemas/como-reparar-un-gimbal-que-no-enciende/",
+      "path": "/problemas/como-reparar-un-gimbal-que-no-enciende/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 15.7
+    },
+    {
+      "url": "https://celularestable.com/problemas/por-que-mi-estabilizador-no-sigue-el-movimiento-correctamente/",
+      "path": "/problemas/por-que-mi-estabilizador-no-sigue-el-movimiento-correctamente/",
+      "clicks": 0,
+      "impressions": 87,
+      "ctr": "0.00%",
+      "position": 7.9
+    },
+    {
+      "url": "https://celularestable.com/problemas/problemas-con-la-aplicacion-de-estabilizadores-soluciones/",
+      "path": "/problemas/problemas-con-la-aplicacion-de-estabilizadores-soluciones/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": "0.00%",
+      "position": 19
+    },
+    {
+      "url": "https://celularestable.com/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+      "path": "/problemas/soluciones-a-vibraciones-en-estabilizadores/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 11.8
+    },
+    {
+      "url": "https://celularestable.com/resenas/dji-osmo-mobile-6-estabilizador-de-cardan-para-telefonos-inteligentes/",
+      "path": "/resenas/dji-osmo-mobile-6-estabilizador-de-cardan-para-telefonos-inteligentes/",
+      "clicks": 0,
+      "impressions": 161,
+      "ctr": "0.00%",
+      "position": 59.5
+    },
+    {
+      "url": "https://celularestable.com/resenas/estabilizador-de-cardan-jcrobot-para-smartphone-la-mejor-luz-para-bicicleta/",
+      "path": "/resenas/estabilizador-de-cardan-jcrobot-para-smartphone-la-mejor-luz-para-bicicleta/",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": "0.00%",
+      "position": 24
+    },
+    {
+      "url": "https://celularestable.com/resenas/isteady-m6-kit-estabilizador-de-cardan-para-telefono-inteligente-la-mejor-luz-para-bicicleta/",
+      "path": "/resenas/isteady-m6-kit-estabilizador-de-cardan-para-telefono-inteligente-la-mejor-luz-para-bicicleta/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 60.4
+    },
+    {
+      "url": "https://celularestable.com/resenas/ulanzi-el-mejor-soporte-de-video-para-telefono-inteligente/",
+      "path": "/resenas/ulanzi-el-mejor-soporte-de-video-para-telefono-inteligente/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": "0.00%",
+      "position": 33.7
+    },
+    {
+      "url": "https://celularestable.com/usos/ajustes-recomendados-para-gimbals/",
+      "path": "/usos/ajustes-recomendados-para-gimbals/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 47.5
+    },
+    {
+      "url": "https://celularestable.com/usos/como-balancear-un-estabilizador-de-celular/",
+      "path": "/usos/como-balancear-un-estabilizador-de-celular/",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": "0.00%",
+      "position": 13.2
+    },
+    {
+      "url": "https://celularestable.com/usos/como-evitar-vibraciones-con-un-gimbal/",
+      "path": "/usos/como-evitar-vibraciones-con-un-gimbal/",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": "0.00%",
+      "position": 13.3
+    },
+    {
+      "url": "https://celularestable.com/usos/como-grabar-en-movimiento-con-un-estabilizador/",
+      "path": "/usos/como-grabar-en-movimiento-con-un-estabilizador/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 27.5
+    },
+    {
+      "url": "https://celularestable.com/usos/como-grabar-videos-de-accion-con-estabilizadores/",
+      "path": "/usos/como-grabar-videos-de-accion-con-estabilizadores/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 67
+    },
+    {
+      "url": "https://celularestable.com/usos/como-grabar-videos-nocturnos-con-un-gimbal/",
+      "path": "/usos/como-grabar-videos-nocturnos-con-un-gimbal/",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": "0.00%",
+      "position": 37.4
+    },
+    {
+      "url": "https://celularestable.com/usos/como-mantener-tu-estabilizador-en-buen-estado/",
+      "path": "/usos/como-mantener-tu-estabilizador-en-buen-estado/",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": "0.00%",
+      "position": 15.8
+    },
+    {
+      "url": "https://celularestable.com/usos/como-mejorar-la-calidad-de-video-con-estabilizadores/",
+      "path": "/usos/como-mejorar-la-calidad-de-video-con-estabilizadores/",
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": "0.00%",
+      "position": 54
+    },
+    {
+      "url": "https://celularestable.com/usos/como-utilizar-accesorios-adicionales-con-gimbals/",
+      "path": "/usos/como-utilizar-accesorios-adicionales-con-gimbals/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": "0.00%",
+      "position": 6
+    },
+    {
+      "url": "https://celularestable.com/usos/guia-para-configurar-un-gimbal-de-celular/",
+      "path": "/usos/guia-para-configurar-un-gimbal-de-celular/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": "0.00%",
+      "position": 95.8
+    },
+    {
+      "url": "https://celularestable.com/usos/guia-paso-a-paso-para-calibrar-tu-gimbal/",
+      "path": "/usos/guia-paso-a-paso-para-calibrar-tu-gimbal/",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": "0.00%",
+      "position": 33.6
+    },
+    {
+      "url": "https://celularestable.com/usos/tecnicas-para-grabar-videos-en-interiores-con-gimbals/",
+      "path": "/usos/tecnicas-para-grabar-videos-en-interiores-con-gimbals/",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": "0.00%",
+      "position": 20.5
+    },
+    {
+      "url": "https://celularestable.com/usos/tips-para-grabar-videos-estables-con-tu-smartphone/",
+      "path": "/usos/tips-para-grabar-videos-estables-con-tu-smartphone/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 79.5
+    },
+    {
+      "url": "https://celularestable.com/usos/trucos-para-grabar-deportes-con-estabilizadores/",
+      "path": "/usos/trucos-para-grabar-deportes-con-estabilizadores/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": "0.00%",
+      "position": 38.5
+    },
+    {
+      "url": "https://celularestable.com/usos/uso-de-estabilizadores-en-diferentes-condiciones-climaticas/",
+      "path": "/usos/uso-de-estabilizadores-en-diferentes-condiciones-climaticas/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": "0.00%",
+      "position": 31
+    }
+  ]
+}
