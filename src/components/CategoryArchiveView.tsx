@@ -5,6 +5,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import Breadcrumbs, { JsonLd } from "./Breadcrumbs";
 import ArticleCard from "./ArticleCard";
+import AdSlot from "./AdSlot";
 
 export const HUB_PER_PAGE = 30;
 
@@ -82,6 +83,8 @@ export default function CategoryArchiveView({
               <ArticleCard key={a.path} article={a} category={category} />
             ))}
           </div>
+
+          <AdSlot variant="adaptable" className="mt-8" />
 
           {totalPages > 1 && (
             <nav

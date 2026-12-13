@@ -10,6 +10,7 @@ import ReadingProgress from "./ReadingProgress";
 import ComparisonTable from "./ComparisonTable";
 import AmazonBox from "./AmazonBox";
 import ArticleCard from "./ArticleCard";
+import AdSlot from "./AdSlot";
 
 export default function ArticleLayout({
   doc,
@@ -236,6 +237,9 @@ export default function ArticleLayout({
             </nav>
           )}
 
+          {/* Verified AdSense In-Article Slot (5970091293, lazy IntersectionObserver, CLS=0) */}
+          <AdSlot variant="in-article" />
+
           {/* Top Comparison Table for Transactional Guides */}
           {isTransactional && doc.comparison && <ComparisonTable comparison={doc.comparison} />}
 
@@ -257,6 +261,9 @@ export default function ArticleLayout({
               }
             />
           )}
+
+          {/* Verified AdSense Adaptable Slot (5366266691, lazy IntersectionObserver, CLS=0) */}
+          <AdSlot variant="adaptable" />
 
           {/* Collapsible FAQs */}
           {doc.faqs && doc.faqs.length > 0 && (

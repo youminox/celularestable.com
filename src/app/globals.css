@@ -293,3 +293,13 @@ body {
 .prose-article tbody tr:nth-child(even) {
   background: #f8fafc;
 }
+
+/* Collapse unfilled or blocked AdSense slots cleanly (zero empty gray boxes, CLS = 0) */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+.ad-slot-wrap:has(ins.adsbygoogle[data-ad-status="unfilled"]),
+.ad-slot-wrap:has(ins.adsbygoogle:empty) {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}

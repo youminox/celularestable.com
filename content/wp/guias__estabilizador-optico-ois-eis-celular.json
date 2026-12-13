@@ -10,10 +10,10 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2024-06-23",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Qué es el estabilizador de un celular (OIS vs EIS) y en qué se diferencia de un gimbal",
-  "seoTitle": "Qué es el estabilizador de un celular (OIS vs EIS)",
-  "metaDescription": "Guía técnica actualizada sobre estabilizador optico ois eis celular: especificaciones reales en gramos, compatibilidad iPhone y Android, consejos.",
+  "seoTitle": "Estabilizador OIS vs EIS en celular: qué es y gimbal",
+  "metaDescription": "Explicación clara de qué es el estabilizador óptico (OIS) y electrónico (EIS) de un celular, cuándo conviene desactivar el EIS y qué aporta un gimbal.",
   "primaryKeyword": "estabilizador optico ois eis celular",
   "quickAnswer": "Resolver o dominar estabilizador optico ois eis celular exige revisar primero el equilibrio físico del smartphone con el estabilizador apagado, confirmar que el peso total con funda no supera el límite de torque de los motores (habitualmente 280–300 g) y ajustar correctamente los permisos Bluetooth, la calibración del sensor IMU y el modo de seguimiento de los ejes.",
   "keyPoints": [

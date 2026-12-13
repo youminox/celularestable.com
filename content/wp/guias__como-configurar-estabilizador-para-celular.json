@@ -10,10 +10,10 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2025-05-25",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Cómo configurar un estabilizador para celular paso a paso desde el primer encendido",
   "seoTitle": "Cómo configurar un estabilizador para celular paso a paso",
-  "metaDescription": "Guía técnica actualizada sobre como configurar estabilizador para celular: especificaciones reales en gramos, compatibilidad iPhone y Android, consejos.",
+  "metaDescription": "Configura tu estabilizador para celular desde cero: equilibrado físico con motores apagados, calibración IMU, modos PF/PTF/Lock y ajustes de cámara 4K.",
   "primaryKeyword": "como configurar estabilizador para celular",
   "quickAnswer": "Resolver o dominar como configurar estabilizador para celular exige revisar primero el equilibrio físico del smartphone con el estabilizador apagado, confirmar que el peso total con funda no supera el límite de torque de los motores (habitualmente 280–300 g) y ajustar correctamente los permisos Bluetooth, la calibración del sensor IMU y el modo de seguimiento de los ejes.",
   "keyPoints": [

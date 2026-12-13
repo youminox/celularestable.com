@@ -10,10 +10,10 @@
   "seoStatus": "indexed",
   "releaseAt": "2026-12-12",
   "datePublished": "2024-06-23",
-  "dateModified": "2026-12-12",
+  "dateModified": "2026-12-13",
   "title": "Seguimiento facial IA en estabilizadores y trípodes: sensor nativo vs aplicación",
-  "seoTitle": "Seguimiento facial IA en estabilizadores y trípodes",
-  "metaDescription": "Guía técnica actualizada sobre seguimiento facial ia en estabilizadores: especificaciones reales en gramos, compatibilidad iPhone y Android, consejos.",
+  "seoTitle": "Seguimiento facial IA en gimbals y trípodes: cómo funciona",
+  "metaDescription": "Comparamos el seguimiento facial IA por sensor óptico sin app, Apple DockKit y seguimiento por aplicación: precisión, distancia y mejores equipos.",
   "primaryKeyword": "seguimiento facial ia en estabilizadores",
   "quickAnswer": "Resolver o dominar seguimiento facial ia en estabilizadores exige revisar primero el equilibrio físico del smartphone con el estabilizador apagado, confirmar que el peso total con funda no supera el límite de torque de los motores (habitualmente 280–300 g) y ajustar correctamente los permisos Bluetooth, la calibración del sensor IMU y el modo de seguimiento de los ejes.",
   "keyPoints": [

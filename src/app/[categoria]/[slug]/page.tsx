@@ -9,7 +9,7 @@ import {
   getSynchronizedRelated,
   isArticlePublished,
 } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { OG_DEFAULT_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -31,31 +31,53 @@ export async function generateMetadata({
 
   const published = isArticlePublished(doc);
   const canonical = `${SITE_URL}${doc.path}`;
+  const ogImg = doc.image
+    ? {
+        url: `${SITE_URL}${doc.image.src}`,
+        width: doc.image.width || 1200,
+        height: doc.image.height || 675,
+        alt: doc.image.alt,
+      }
+    : {
+        url: OG_DEFAULT_IMAGE,
+        width: 1200,
+        height: 630,
+        alt: `${doc.title} — ${SITE_NAME}`,
+      };
 
   return {
     title: doc.seoTitle || doc.title,
     description: doc.metaDescription,
     alternates: { canonical },
-    robots: published ? { index: true, follow: true } : { index: false, follow: true },
+    robots: published
+      ? {
+          index: true,
+          follow: true,
+          googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+          },
+        }
+      : { index: false, follow: true },
     openGraph: {
       type: "article",
+      locale: "es_ES",
+      siteName: SITE_NAME,
       url: canonical,
       title: doc.seoTitle || doc.title,
       description: doc.metaDescription,
       publishedTime: doc.datePublished,
       modifiedTime: doc.dateModified || doc.datePublished,
-      ...(doc.image
-        ? {
-            images: [
-              {
-                url: `${SITE_URL}${doc.image.src}`,
-                width: doc.image.width || 1200,
-                height: doc.image.height || 675,
-                alt: doc.image.alt,
-              },
-            ],
-          }
-        : {}),
+      images: [ogImg],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: doc.seoTitle || doc.title,
+      description: doc.metaDescription,
+      images: [ogImg.url],
     },
   };
 }
