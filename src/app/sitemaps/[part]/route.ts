@@ -35,6 +35,7 @@ export async function GET(
     const pages = [
       "/",
       "/sobre-nosotros/",
+      "/carlos-eden-lingan-borja/",
       "/contacto/",
       "/aviso-legal/",
       "/politica-de-privacidad/",

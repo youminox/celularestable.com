@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AMAZON_DISCLOSURE, OWNER_CITY, OWNER_EMAIL, OWNER_NAME } from "@/lib/site";
+import { AMAZON_DISCLOSURE, OWNER_EMAIL } from "@/lib/site";
 
 const SILOS_1 = [
   { href: "/guias/", label: "Gimbals de 3 Ejes" },
@@ -42,8 +42,15 @@ export default function Footer() {
               Laboratorio editorial independiente especializado en estabilizadores de 3 ejes,
               trípodes IA, soportes antivibración y equipamiento real de videografía móvil.
             </p>
-            <p className="mt-4 text-xs leading-relaxed text-slate-400">
-              Titular: <strong className="text-slate-200">{OWNER_NAME}</strong> · {OWNER_CITY} ·{" "}
+            <p className="mt-4 text-xs leading-relaxed text-slate-300">
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-white underline decoration-cyan-400/80 underline-offset-4 transition-colors hover:text-cyan-300"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              . Contacto:{" "}
               <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-cyan-400">
                 {OWNER_EMAIL}
               </a>
@@ -99,7 +106,7 @@ export default function Footer() {
         <div className="mt-12 border-t border-slate-800/90 pt-6 text-xs leading-relaxed text-slate-400 flex flex-col sm:flex-row justify-between gap-4">
           <p>{AMAZON_DISCLOSURE}</p>
           <p className="shrink-0 text-slate-500">
-            © {new Date().getFullYear()} CelularEstable.com · {OWNER_NAME}
+            © {new Date().getFullYear()} CelularEstable.com
           </p>
         </div>
       </div>
