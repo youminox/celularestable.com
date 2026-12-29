@@ -17,6 +17,7 @@ import {
   GOOGLE_FC_SIGNAL_SCRIPT,
   GOOGLE_FC_SRC,
 } from "@/lib/adsense-recovery";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const sans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -124,6 +125,7 @@ export default function RootLayout({
         {children}
         <ClientEffects />
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
