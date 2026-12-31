@@ -6,7 +6,9 @@ import ReadingProgress from "@/components/ReadingProgress";
 import SplitHeading from "@/components/SplitHeading";
 import ArticleCard from "@/components/ArticleCard";
 import GimbalSelectorTool from "@/components/GimbalSelectorTool";
+import AmazonBox from "@/components/AmazonBox";
 import { JsonLd } from "@/components/Breadcrumbs";
+import { HOME_STAR_GIMBALS } from "@/lib/amazon";
 import {
   getCategories,
   getCategoryMap,
@@ -258,6 +260,25 @@ export default function HomePage() {
               <GimbalSelectorTool />
             </div>
           </div>
+        </section>
+
+        {/* 4.5. Star Gimbals Live Amazon Showcase */}
+        <section className="wrap py-12" aria-labelledby="vitrina-gimbals-estrella">
+          <div className="max-w-2xl">
+            <span className="eyebrow" data-reveal>
+              Vitrina Técnica en Vivo
+            </span>
+            <SplitHeading
+              text="Los 3 estabilizadores estrella"
+              accent={{ text: "recomendados para iPhone y Android", className: "text-cyan-700" }}
+              className="section-title mt-2"
+            />
+          </div>
+          <AmazonBox
+            products={HOME_STAR_GIMBALS}
+            eyebrow="Top 3 Gimbals de 3 Ejes · Amazon Verificado"
+            title="Comparativa directa: DJI Osmo Mobile 7P, Insta360 Flow 2 Pro y Zhiyun Smooth 5S AI"
+          />
         </section>
 
         {/* 5. Bento Grid of the 10 Thematic Silos */}
