@@ -36,7 +36,7 @@ export default function GimbalSelectorTool() {
   const [phoneId, setPhoneId] = useState("iphone-promax");
   const [accIds, setAccIds] = useState<string[]>(["case"]);
   const [scenario, setScenario] = useState("reels");
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());

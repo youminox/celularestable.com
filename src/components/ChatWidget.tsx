@@ -61,7 +61,7 @@ function getVisitorId(): string {
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [enabled, setEnabled] = useState(true);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);

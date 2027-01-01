@@ -243,23 +243,20 @@ export const CURATED_AMAZON_CATALOG: CuratedAmazonProduct[] = [
 ];
 
 export function detectUserAmazonRegion(): AmazonStoreRegion {
-  if (typeof window === "undefined") return "US";
+  if (typeof window === "undefined") return "ES";
   try {
-    const saved = window.localStorage.getItem("ce_amazon_region");
+    const saved = window.localStorage.getItem("ce_amazon_region_v2");
     if (saved === "ES" || saved === "US") return saved;
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (tz.startsWith("Europe/") || lang === "es-es") return "ES";
-    return "US";
   } catch {
-    return "US";
+    // ignore storage errors
   }
+  return "ES";
 }
 
 export function saveUserAmazonRegion(region: AmazonStoreRegion) {
   if (typeof window === "undefined") return;
   try {
-    window.localStorage.setItem("ce_amazon_region", region);
+    window.localStorage.setItem("ce_amazon_region_v2", region);
   } catch {
     // ignore
   }
